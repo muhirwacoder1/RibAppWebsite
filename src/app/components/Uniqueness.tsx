@@ -33,30 +33,80 @@ export function Uniqueness() {
           {/* Image */}
           <div
             className={`relative transition-all duration-700 ${visible ? "opacity-100 translate-x-0" : "opacity-0 -translate-x-8"}`}
+            style={{ height: "480px" }}
           >
-            <div className="relative rounded-2xl overflow-hidden shadow-2xl">
+            {/* Decorative background dots */}
+            <div className="absolute bottom-0 left-0 w-32 h-32 -z-10"
+              style={{
+                backgroundImage: "radial-gradient(circle, #0e5430 1.5px, transparent 1.5px)",
+                backgroundSize: "14px 14px",
+                opacity: 0.18,
+              }}
+            />
+            <div className="absolute top-4 right-4 w-20 h-20 -z-10"
+              style={{
+                backgroundImage: "radial-gradient(circle, #c9a84c 1.5px, transparent 1.5px)",
+                backgroundSize: "12px 12px",
+                opacity: 0.25,
+              }}
+            />
+
+            {/* Image 1 — top left, larger */}
+            <div
+              className="absolute top-0 left-0 rounded-2xl overflow-hidden shadow-2xl"
+              style={{
+                width: "72%",
+                height: "58%",
+                border: "5px solid white",
+                zIndex: 2,
+              }}
+            >
               <img
                 src="https://images.unsplash.com/photo-1756312177227-1dbdead7841f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=800"
                 alt="Person learning digital rehabilitation on phone"
-                className="w-full h-[460px] object-cover"
+                className="w-full h-full object-cover"
               />
-              {/* Floating card */}
-              <div
-                className="absolute bottom-6 left-6 right-6 p-4 rounded-xl backdrop-blur-sm"
-                style={{ backgroundColor: "rgba(14, 84, 48, 0.92)" }}
-              >
-                <p className="text-white text-sm font-medium">🌍 Serving communities across Rwanda since 2022</p>
-              </div>
             </div>
-            {/* Decorative */}
+
+            {/* Image 2 — overlapping bottom right */}
             <div
-              className="absolute -bottom-6 -right-6 w-40 h-40 rounded-2xl -z-10"
-              style={{ backgroundColor: "#e8f5ee" }}
-            />
+              className="absolute rounded-2xl overflow-hidden shadow-2xl"
+              style={{
+                width: "70%",
+                height: "54%",
+                bottom: 0,
+                right: 0,
+                border: "5px solid white",
+                zIndex: 3,
+              }}
+            >
+              <img
+                src="https://images.unsplash.com/photo-1553777907-f5dbbbb44d7c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=800"
+                alt="LIVU Care team supporting the community"
+                className="w-full h-full object-cover"
+              />
+            </div>
+
+            {/* Green accent shape top-right */}
             <div
-              className="absolute -top-6 -left-6 w-24 h-24 rounded-full -z-10"
-              style={{ backgroundColor: "#c9a84c", opacity: 0.15 }}
+              className="absolute -top-6 right-8 w-12 h-12 rotate-45 rounded-md -z-10"
+              style={{ backgroundColor: "#e8f5ee", border: "2px solid #0e5430", opacity: 0.7 }}
             />
+            {/* Small gold badge */}
+            <div
+              className="absolute z-10 flex flex-col items-center justify-center rounded-2xl shadow-lg"
+              style={{
+                width: "88px",
+                height: "88px",
+                bottom: "26%",
+                left: "54%",
+                transform: "translate(-50%, 50%)",
+                backgroundColor: "#0e5430",
+              }}
+            >
+              <span className="text-white font-bold" style={{ fontSize: "1.4rem" }}>4+</span>
+              <span className="text-white/80 text-xs text-center leading-tight px-1">Years of Care</span>
+            </div>
           </div>
 
           {/* Text */}

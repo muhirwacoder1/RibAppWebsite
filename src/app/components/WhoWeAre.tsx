@@ -1,5 +1,9 @@
 import { useRef, useEffect, useState } from "react";
 import { ArrowRight } from "lucide-react";
+import certifiedIcon from "figma:asset/6abee1f98aba492b416df1374fb8360112aa0e4b.png";
+import mobileIcon from "figma:asset/7071564a2667d6f428845ff22484600989ac047b.png";
+import familyIcon from "figma:asset/8b13dd5875b2821bfdad8166b4135028557e3454.png";
+import communityIcon from "figma:asset/d080b951469e222e0c306cee54ee37db0d487e2b.png";
 
 export function WhoWeAre() {
   const ref = useRef<HTMLDivElement>(null);
@@ -45,18 +49,18 @@ export function WhoWeAre() {
 
             <div className="grid grid-cols-2 gap-4 mb-8">
               {[
-                { icon: "🏥", label: "Certified Therapists" },
-                { icon: "📱", label: "Mobile-First Platform" },
-                { icon: "👨‍👩‍👧", label: "Family-Centered" },
-                { icon: "🌍", label: "Community-Driven" },
+                { icon: certifiedIcon, label: "Certified Therapists" },
+                { icon: mobileIcon, label: "Mobile-First Platform" },
+                { icon: familyIcon, label: "Family-Centered" },
+                { icon: communityIcon, label: "Community-Driven" },
               ].map((item) => (
                 <div
                   key={item.label}
                   className="flex items-center gap-3 p-3 rounded-xl"
-                  style={{ backgroundColor: "white" }}
+                  style={{ backgroundColor: "#0e5430" }}
                 >
-                  <span className="text-xl">{item.icon}</span>
-                  <span className="text-sm font-medium" style={{ color: "#1a1a1a" }}>{item.label}</span>
+                  <img src={item.icon} alt={item.label} className="w-8 h-8 object-contain shrink-0" style={{ filter: "brightness(0) invert(1)" }} />
+                  <span className="text-sm font-medium" style={{ color: "white" }}>{item.label}</span>
                 </div>
               ))}
             </div>
