@@ -5,44 +5,51 @@ const team = [
   {
     name: "Uwase Flora",
     role: "Chief Executive Officer",
-    image: "https://images.unsplash.com/photo-1710778044102-56a3a6b69a1b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600",
+    image: "/team/Screenshot 2026-03-29 111107.png",
     bg: "#d4e8dc",
+    linkedin: "https://www.linkedin.com/in/uwase-flora-006949281/",
   },
   {
     name: "Shemsa Patience",
     role: "Chief Operations Officer",
     image: "https://images.unsplash.com/photo-1772547397971-22935ae9e140?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600",
     bg: "#e8f5ee",
+    linkedin: "#",
   },
   {
     name: "Twizerimana Fannis",
     role: "Senior Consultant Physiotherapist",
     image: "https://images.unsplash.com/photo-1743896158768-ffbda6f2e9d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600",
     bg: "#c9e0d4",
+    linkedin: "#",
   },
   {
     name: "Peter Mooni Nyangenzi",
     role: "Occupational Therapist Specialist",
     image: "https://images.unsplash.com/photo-1608651172105-659699bd9267?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600",
     bg: "#f5e9ce",
+    linkedin: "https://www.linkedin.com/company/risebeyong-organisation/posts/?feedView=all",
   },
   {
     name: "Muhirwa Alex",
     role: "Software Developer",
     image: "https://images.unsplash.com/photo-1689857538296-b6e1a392a91d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600",
     bg: "#ddeee4",
+    linkedin: "#",
   },
   {
     name: "Celia Fisher",
     role: "Advisor",
     image: "https://images.unsplash.com/photo-1710778044102-56a3a6b69a1b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600",
     bg: "#e8e0f5",
+    linkedin: "#",
   },
   {
     name: "Farayi Kaseke",
     role: "Project Advisor",
     image: "https://images.unsplash.com/photo-1671450960874-0903baf942c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600",
     bg: "#f0e8d8",
+    linkedin: "#",
   },
 ];
 
@@ -101,16 +108,16 @@ export function Team() {
                 onMouseEnter={() => setActiveIndex(i)}
                 className="relative shrink-0 cursor-pointer"
                 style={{
-                  width: isActive ? "200px" : "80px",
-                  height: isActive ? "340px" : "260px",
+                  width: isActive ? "220px" : "80px",
+                  height: isActive ? "360px" : "260px",
                   borderRadius: "9999px",
                   overflow: "hidden",
-                  transition: "width 0.5s cubic-bezier(0.4,0,0.2,1), height 0.5s cubic-bezier(0.4,0,0.2,1)",
+                  transition: "all 0.6s cubic-bezier(0.23, 1, 0.32, 1)",
                   backgroundColor: member.bg,
                   boxShadow: isActive
-                    ? "0 20px 50px rgba(14,84,48,0.25)"
-                    : "0 4px 16px rgba(0,0,0,0.08)",
-                  transitionDelay: `${i * 40}ms`,
+                    ? "0 25px 60px rgba(14,84,48,0.3)"
+                    : "0 4px 20px rgba(0,0,0,0.06)",
+                  transitionDelay: `${i * 30}ms`,
                 }}
               >
                 {/* Photo */}
@@ -137,27 +144,30 @@ export function Team() {
 
                 {/* Name + Role — shown when active */}
                 <div
-                  className="absolute bottom-0 left-0 right-0 px-5 py-5 transition-all duration-500"
+                  className="absolute bottom-0 left-0 right-0 px-5 pb-8 pt-10 flex flex-col items-center text-center transition-all duration-500"
                   style={{
                     opacity: isActive ? 1 : 0,
-                    transform: isActive ? "translateY(0)" : "translateY(10px)",
+                    visibility: isActive ? "visible" : "hidden",
+                    transform: isActive ? "translateY(0)" : "translateY(20px)",
                   }}
                 >
-                  <p className="text-white font-bold leading-tight" style={{ fontSize: "1rem" }}>
+                  <p className="text-white font-bold leading-tight mb-1" style={{ fontSize: "1.05rem" }}>
                     {member.name}
                   </p>
-                  <p className="text-white/75 mt-0.5" style={{ fontSize: "0.75rem", lineHeight: "1.4" }}>
+                  <p className="text-white/80 font-medium" style={{ fontSize: "0.7rem", lineHeight: "1.3", maxWidth: "160px" }}>
                     {member.role}
                   </p>
                   {/* LinkedIn */}
                   <a
-                    href="#"
+                    href={member.linkedin}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     aria-label={`${member.name} on LinkedIn`}
-                    className="inline-flex items-center justify-center mt-3 w-7 h-7 rounded-full transition-all duration-200 hover:scale-110"
-                    style={{ backgroundColor: "rgba(255,255,255,0.2)", color: "white" }}
+                    className="mt-4 w-8 h-8 rounded-full flex items-center justify-center transition-all duration-300 hover:scale-110 active:scale-95"
+                    style={{ backgroundColor: "rgba(255,255,255,0.25)", backdropFilter: "blur(4px)" }}
                     onClick={(e) => e.stopPropagation()}
                   >
-                    <img src="/icons8-linkedin-48.png" alt="LinkedIn" className="w-4 h-4 object-contain" />
+                    <img src="/icons8-linkedin-48.png" alt="LinkedIn" className="w-5 h-5 object-contain" />
                   </a>
                 </div>
               </div>
