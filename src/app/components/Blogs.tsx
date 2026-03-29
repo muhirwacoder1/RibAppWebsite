@@ -1,36 +1,13 @@
 import { useRef, useEffect, useState } from "react";
 import { ArrowRight, Calendar } from "lucide-react";
-
-const blogs = [
-  {
-    title: "5 Ways Digital Rehab is Changing Lives in Rwanda",
-    category: "Digital Health",
-    date: "May 10, 2025",
-    excerpt: "Discover how mobile-first rehabilitation tools are breaking down barriers and transforming recovery outcomes in Rwandan communities.",
-    image: "https://images.unsplash.com/photo-1653212883766-132e1977a4b1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600",
-    categoryColor: "#0e5430",
-  },
-  {
-    title: "How Caregivers Are Becoming the Backbone of Home Recovery",
-    category: "Caregiving",
-    date: "April 22, 2025",
-    excerpt: "LIVU Care's caregiver training programs are creating a new generation of empowered home health advocates across Rwanda.",
-    image: "https://images.unsplash.com/photo-1686052401814-d0430982f8f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600",
-    categoryColor: "#2d8653",
-  },
-  {
-    title: "Inclusive Technology: Designing for People with Disabilities",
-    category: "Accessibility",
-    date: "March 15, 2025",
-    excerpt: "A deep dive into how LIVU Care builds accessible digital tools that truly meet the needs of users with diverse disabilities.",
-    image: "https://images.unsplash.com/photo-1576089235406-0612d7bb033e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600",
-    categoryColor: "#c9a84c",
-  },
-];
+import { Link } from "react-router";
+import { sanityClient, urlFor } from "../../sanityClient";
 
 export function Blogs() {
   const ref = useRef<HTMLDivElement>(null);
   const [visible, setVisible] = useState(false);
+  const [blogs, setBlogs] = useState<any[]>([]);
+  const [loading, setLoading] = useState(true);
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -39,6 +16,17 @@ export function Blogs() {
     );
     if (ref.current) observer.observe(ref.current);
     return () => observer.disconnect();
+  }, []);
+
+  useEffect(() => {
+    sanityClient.fetch(`*[_type == "post"] | order(_createdAt desc)[0...3]`)
+      .then((data) => {
+        setBlogs(data);
+      })
+      .catch((err) => {
+        console.error("Sanity fetch error:", err);
+      })
+      .finally(() => setLoading(false));
   }, []);
 
   return (
@@ -66,73 +54,86 @@ export function Blogs() {
               Latest Insights
             </h2>
           </div>
-          <a
-            href="#"
-            className="flex items-center gap-2 text-sm font-semibold group"
+          <Link
+            to="/blog"
+            className="flex items-center gap-2 text-sm font-semibold group transition-colors hover:text-[#FFAA00]"
             style={{ color: "#0e5430" }}
           >
             View All Articles
             <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
-          </a>
+          </Link>
         </div>
 
         {/* Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          {blogs.map((blog, i) => (
-            <article
-              key={blog.title}
-              className={`group rounded-2xl overflow-hidden transition-all duration-500 hover:shadow-xl hover:-translate-y-1 ${
-                visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
-              }`}
-              style={{
-                backgroundColor: "white",
-                border: "1px solid #e8f5ee",
-                transitionDelay: `${i * 120}ms`,
-              }}
-            >
-              {/* Image */}
-              <div className="h-48 overflow-hidden">
-                <img
-                  src={blog.image}
-                  alt={blog.title}
-                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-                />
-              </div>
-
-              {/* Content */}
-              <div className="p-6">
-                <div className="flex items-center justify-between mb-3">
-                  <span
-                    className="text-xs font-semibold px-2.5 py-1 rounded-full"
-                    style={{ backgroundColor: "#e8f5ee", color: blog.categoryColor }}
-                  >
-                    {blog.category}
-                  </span>
-                  <div className="flex items-center gap-1 text-xs" style={{ color: "#999" }}>
-                    <Calendar size={12} />
-                    {blog.date}
-                  </div>
+        {loading ? (
+          <div className="flex items-center justify-center h-48">
+            <p className="font-bold text-[#0e5430] animate-pulse">Loading latest articles...</p>
+          </div>
+        ) : blogs.length === 0 ? (
+          <div className="flex items-center justify-center h-48 bg-[#f9fdfb] rounded-2xl border-2 border-dashed border-[#e8f5ee]">
+            <p className="text-gray-500 font-medium">No articles published yet. Check back soon!</p>
+          </div>
+        ) : (
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {blogs.map((blog, i) => (
+              <article
+                key={blog._id}
+                className={`group rounded-2xl overflow-hidden transition-all duration-500 hover:shadow-xl hover:-translate-y-1 ${
+                  visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+                }`}
+                style={{
+                  backgroundColor: "white",
+                  border: "1px solid #e8f5ee",
+                  transitionDelay: `${i * 120}ms`,
+                }}
+              >
+                {/* Image */}
+                <div className="h-48 overflow-hidden bg-gray-100">
+                  {blog.mainImage && (
+                    <img
+                      src={urlFor(blog.mainImage).width(600).url()}
+                      alt={blog.title}
+                      className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    />
+                  )}
                 </div>
 
-                <h3 className="mb-3 font-bold leading-snug" style={{ color: "#1a1a1a", fontSize: "1rem" }}>
-                  {blog.title}
-                </h3>
-                <p className="text-sm mb-4 leading-relaxed" style={{ color: "#111" }}>
-                  {blog.excerpt}
-                </p>
+                {/* Content */}
+                <div className="p-6">
+                  <div className="flex items-center justify-between mb-3">
+                    <span
+                      className="text-xs font-semibold px-2.5 py-1 rounded-full text-[#c9a84c] bg-[#e8f5ee]"
+                    >
+                      {blog.category || "General"}
+                    </span>
+                    <div className="flex items-center gap-1 text-xs" style={{ color: "#999" }}>
+                      <Calendar size={12} />
+                      {(blog.publishedAt || blog._createdAt)
+                        ? new Date(blog.publishedAt || blog._createdAt).toLocaleDateString()
+                        : "Recent"}
+                    </div>
+                  </div>
 
-                <a
-                  href="#"
-                  className="inline-flex items-center gap-1.5 text-sm font-semibold group/link"
-                  style={{ color: "#0e5430" }}
-                >
-                  Read More
-                  <ArrowRight size={14} className="group-hover/link:translate-x-1 transition-transform" />
-                </a>
-              </div>
-            </article>
-          ))}
-        </div>
+                  <h3 className="mb-3 font-bold leading-snug" style={{ color: "#1a1a1a", fontSize: "1rem" }}>
+                    {blog.title}
+                  </h3>
+                  <p className="text-sm mb-4 leading-relaxed line-clamp-3" style={{ color: "#111" }}>
+                    {blog.excerpt || "Click to read more about this topic..."}
+                  </p>
+
+                  <Link
+                    to={`/blog/${blog.slug?.current}`}
+                    className="inline-flex items-center gap-1.5 text-sm font-semibold group/link"
+                    style={{ color: "#0e5430" }}
+                  >
+                    Read More
+                    <ArrowRight size={14} className="group-hover/link:translate-x-1 transition-transform" />
+                  </Link>
+                </div>
+              </article>
+            ))}
+          </div>
+        )}
       </div>
     </section>
   );

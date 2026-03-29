@@ -1,27 +1,32 @@
 import { useRef, useEffect, useState } from "react";
 import { ArrowUpRight } from "lucide-react";
+import { Link } from "react-router";
 
 const services = [
   {
     title: "Digital Rehabilitation",
+    slug: "digital-rehabilitation",
     description: "Access certified physiotherapy programs via our mobile app — guided exercises, progress tracking, and video consultations from any location in Rwanda.",
     image: "/SERVISES/image-6.png",
     accent: "#c9a84c",
   },
   {
     title: "Home-Based Care",
+    slug: "home-based-care",
     description: "Our specialists bring rehabilitation directly to your home, ensuring safe, comfortable recovery in a familiar environment with professional oversight.",
     image: "/SERVISES/image-4.png",
     accent: "#0e5430",
   },
   {
     title: "Caregiver Empowerment",
+    slug: "caregiver-empowerment",
     description: "Structured training programs equip family members and professional caregivers with the skills needed to support rehabilitation confidently.",
     image: "/SERVISES/image-3.png",
     accent: "#0e5430",
   },
   {
     title: "Online Consultation",
+    slug: "online-consultation",
     description: "Instant access to licensed therapists and healthcare professionals through secure video calls, chat, and remote monitoring tools.",
     image: "/SERVISES/image-5.png",
     accent: "#0e5430",
@@ -93,7 +98,8 @@ function ServiceCard({
         </div>
 
         {/* Arrow button */}
-        <button
+        <Link
+          to={`/services/${service.slug}`}
           className="shrink-0 w-10 h-10 rounded-full flex items-center justify-center transition-all duration-300 hover:scale-110"
           style={{
             backgroundColor: active ? "#c9a84c" : "rgba(255,255,255,0.15)",
@@ -105,7 +111,7 @@ function ServiceCard({
             size={18}
             style={{ color: active ? "white" : "rgba(255,255,255,0.9)" }}
           />
-        </button>
+        </Link>
       </div>
 
       {/* Top label chip — only when not active */}
@@ -123,8 +129,10 @@ function ServiceCard({
 
 export function Services() {
   const ref = useRef<HTMLDivElement>(null);
+  const scrollRef = useRef<HTMLDivElement>(null);
   const [visible, setVisible] = useState(false);
   const [activeIndex, setActiveIndex] = useState(0);
+  const [isPaused, setIsPaused] = useState(false);
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -134,6 +142,32 @@ export function Services() {
     if (ref.current) observer.observe(ref.current);
     return () => observer.disconnect();
   }, []);
+
+  // Auto-slide on mobile
+  useEffect(() => {
+    const isMobile = window.matchMedia("(max-width: 768px)").matches;
+    if (!isMobile || isPaused) return;
+
+    const interval = setInterval(() => {
+      setActiveIndex((prev) => (prev + 1) % services.length);
+    }, 4000);
+
+    return () => clearInterval(interval);
+  }, [isPaused]);
+
+  // Scroll active card into view on mobile
+  useEffect(() => {
+    const isMobile = window.matchMedia("(max-width: 768px)").matches;
+    if (isMobile && scrollRef.current) {
+      const activeElement = scrollRef.current.children[activeIndex] as HTMLElement;
+      if (activeElement) {
+        scrollRef.current.scrollTo({
+          left: activeElement.offsetLeft - (scrollRef.current.clientWidth / 2) + (activeElement.clientWidth / 2),
+          behavior: "smooth",
+        });
+      }
+    }
+  }, [activeIndex]);
 
   return (
     <section
@@ -181,8 +215,13 @@ export function Services() {
 
         {/* Cards row — scrollable on mobile */}
         <div
-          className="flex md:justify-center gap-4 md:gap-8 overflow-x-auto pb-4"
+          ref={scrollRef}
+          className="flex md:justify-center gap-4 md:gap-8 overflow-x-auto pb-4 px-4 md:px-0"
           style={{ scrollbarWidth: "none", msOverflowStyle: "none" }}
+          onMouseEnter={() => setIsPaused(true)}
+          onMouseLeave={() => setIsPaused(false)}
+          onTouchStart={() => setIsPaused(true)}
+          onTouchEnd={() => setIsPaused(false)}
         >
           {services.map((service, i) => (
             <ServiceCard

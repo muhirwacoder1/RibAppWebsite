@@ -11,6 +11,10 @@ import { Blogs } from "./components/Blogs";
 import { FAQ } from "./components/FAQ";
 import { Footer } from "./components/Footer";
 
+import { Routes, Route } from "react-router";
+import BlogPost from "./pages/BlogPost";
+import ServiceDetail from "./pages/ServiceDetail";
+
 export default function App() {
   return (
     <div
@@ -19,16 +23,27 @@ export default function App() {
     >
       <Navbar />
       <main>
-        <Hero />
-        <Partners />
-        <Uniqueness />
-        <WhoWeAre />
-        <Services />
-        <Values />
-        <Team />
-        <Testimonials />
-        <Blogs />
-        <FAQ />
+        <Routes>
+          <Route
+            path="/"
+            element={
+              <>
+                <Hero />
+                <Partners />
+                <Uniqueness />
+                <WhoWeAre />
+                <Services />
+                <Values />
+                <Team />
+                <Testimonials />
+                <Blogs />
+                <FAQ />
+              </>
+            }
+          />
+          <Route path="/blog/:slug" element={<BlogPost />} />
+          <Route path="/services/:slug" element={<ServiceDetail />} />
+        </Routes>
       </main>
       <Footer />
     </div>
