@@ -174,7 +174,7 @@ export function Services() {
       id="services"
       ref={ref}
       className="py-20 md:py-28 overflow-hidden"
-      style={{ backgroundColor: "white", fontFamily: "'Century Gothic', 'AppleGothic', 'Nunito', sans-serif" }}
+      style={{ backgroundColor: "#0e5430", fontFamily: "'Century Gothic', 'AppleGothic', 'Nunito', sans-serif" }}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
@@ -186,14 +186,14 @@ export function Services() {
           <div>
             <span
               className="inline-block text-sm md:text-base font-bold uppercase tracking-widest px-4 py-2 rounded-full mb-4"
-              style={{ backgroundColor: "#e8f5ee", color: "#FFAA00" }}
+              style={{ backgroundColor: "rgba(255,255,255,0.1)", color: "#FFAA00", border: "1px solid rgba(255,170,0,0.3)" }}
             >
               What We Offer
             </span>
-            <h2 style={{ fontSize: "clamp(1.8rem, 3.5vw, 2.6rem)", fontWeight: 800, color: "#1a1a1a" }}>
+            <h2 style={{ fontSize: "clamp(1.8rem, 3.5vw, 2.6rem)", fontWeight: 800, color: "white" }}>
               Our Services
             </h2>
-            <p className="mt-3" style={{ color: "#111", maxWidth: "480px", lineHeight: "1.7" }}>
+            <p className="mt-3" style={{ color: "rgba(255,255,255,0.8)", maxWidth: "480px", lineHeight: "1.7" }}>
               Comprehensive rehabilitation solutions tailored for individuals, families, and communities across Rwanda.
             </p>
           </div>
@@ -201,13 +201,13 @@ export function Services() {
           {/* Service count badge */}
           <div
             className="flex items-center gap-2 px-4 py-2 rounded-full shrink-0"
-            style={{ backgroundColor: "#e8f5ee" }}
+            style={{ backgroundColor: "rgba(255,255,255,0.1)", border: "1px solid rgba(255,255,255,0.2)" }}
           >
-            <span className="text-sm font-bold" style={{ color: "#0e5430" }}>
+            <span className="text-sm font-bold" style={{ color: "#FFAA00" }}>
               {String(activeIndex + 1).padStart(2, "0")}
             </span>
-            <span className="text-sm" style={{ color: "#aaa" }}>/</span>
-            <span className="text-sm" style={{ color: "#999" }}>
+            <span className="text-sm" style={{ color: "rgba(255,255,255,0.3)" }}>/</span>
+            <span className="text-sm" style={{ color: "rgba(255,255,255,0.5)" }}>
               {String(services.length).padStart(2, "0")}
             </span>
           </div>
@@ -250,7 +250,7 @@ export function Services() {
               style={{
                 width: activeIndex === i ? "28px" : "8px",
                 height: "8px",
-                backgroundColor: activeIndex === i ? "#0e5430" : "#d0e8da",
+                backgroundColor: activeIndex === i ? "#FFAA00" : "rgba(255,255,255,0.2)",
               }}
               aria-label={`View service ${i + 1}`}
             />

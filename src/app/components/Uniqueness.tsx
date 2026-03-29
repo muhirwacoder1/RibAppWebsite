@@ -26,26 +26,26 @@ export function Uniqueness() {
       id="about"
       ref={ref}
       className="py-20 md:py-28"
-      style={{ backgroundColor: "white", fontFamily: "'Century Gothic', 'AppleGothic', 'Nunito', sans-serif" }}
+      style={{ backgroundColor: "#0e5430", fontFamily: "'Century Gothic', 'AppleGothic', 'Nunito', sans-serif" }}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
           {/* Image */}
           <div
-            className={`relative transition-all duration-700 ${visible ? "opacity-100 translate-x-0" : "opacity-0 -translate-x-8"}`}
+            className={`relative transition-all duration-700 ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}
             style={{ height: "480px" }}
           >
             {/* Decorative background dots */}
             <div className="absolute bottom-0 left-0 w-32 h-32 -z-10"
               style={{
-                backgroundImage: "radial-gradient(circle, #0e5430 1.5px, transparent 1.5px)",
+                backgroundImage: "radial-gradient(circle, rgba(255,255,255,0.2) 1.5px, transparent 1.5px)",
                 backgroundSize: "14px 14px",
                 opacity: 0.18,
               }}
             />
             <div className="absolute top-4 right-4 w-20 h-20 -z-10"
               style={{
-                backgroundImage: "radial-gradient(circle, #c9a84c 1.5px, transparent 1.5px)",
+                backgroundImage: "radial-gradient(circle, #FFAA00 1.5px, transparent 1.5px)",
                 backgroundSize: "12px 12px",
                 opacity: 0.25,
               }}
@@ -57,7 +57,7 @@ export function Uniqueness() {
               style={{
                 width: "72%",
                 height: "58%",
-                border: "5px solid white",
+                border: "4px solid rgba(255,255,255,0.1)",
                 zIndex: 2,
               }}
             >
@@ -76,7 +76,7 @@ export function Uniqueness() {
                 height: "54%",
                 bottom: 0,
                 right: 0,
-                border: "5px solid white",
+                border: "4px solid rgba(255,255,255,0.1)",
                 zIndex: 3,
               }}
             >
@@ -87,10 +87,10 @@ export function Uniqueness() {
               />
             </div>
 
-            {/* Green accent shape top-right */}
+            {/* Accent shape top-right */}
             <div
               className="absolute -top-6 right-8 w-12 h-12 rotate-45 rounded-md -z-10"
-              style={{ backgroundColor: "#e8f5ee", border: "2px solid #0e5430", opacity: 0.7 }}
+              style={{ backgroundColor: "rgba(255,170,0,0.2)", border: "1px solid #FFAA00", opacity: 0.7 }}
             />
 
           </div>
@@ -101,15 +101,15 @@ export function Uniqueness() {
           >
             <span
               className="inline-block text-sm md:text-base font-bold uppercase tracking-widest px-4 py-2 rounded-full mb-4"
-              style={{ backgroundColor: "#e8f5ee", color: "#FFAA00" }}
+              style={{ backgroundColor: "rgba(255,255,255,0.1)", color: "#FFAA00" }}
             >
               What Makes Us Different
             </span>
-            <h2 className="mb-5" style={{ fontSize: "clamp(1.6rem, 3vw, 2.4rem)", fontWeight: 800, color: "#1a1a1a", lineHeight: 1.2 }}>
+            <h2 className="mb-5" style={{ fontSize: "clamp(1.6rem, 3vw, 2.4rem)", fontWeight: 800, color: "white", lineHeight: 1.2 }}>
               Breaking Barriers in{" "}
-              <span style={{ color: "#0e5430" }}>Home Rehabilitation</span>
+              <span style={{ color: "#FFAA00" }}>Home Rehabilitation</span>
             </h2>
-            <p className="mb-8" style={{ color: "#111", lineHeight: "1.8", fontSize: "1rem" }}>
+            <p className="mb-8" style={{ color: "rgba(255,255,255,0.8)", lineHeight: "1.8", fontSize: "1rem" }}>
               Many families in Rwanda struggle with distance, cost, and limited rehab access.
               LIVU Care brings care home with digital guidance, caregiver training, and
               professional support — making rehabilitation accessible to everyone, everywhere.
@@ -118,8 +118,8 @@ export function Uniqueness() {
             <ul className="space-y-3 mb-8">
               {points.map((point) => (
                 <li key={point} className="flex items-start gap-3">
-                  <CheckCircle2 size={20} className="mt-0.5 shrink-0" style={{ color: "#0e5430" }} />
-                  <span style={{ color: "#111", fontSize: "0.95rem" }}>{point}</span>
+                  <CheckCircle2 size={20} className="mt-0.5 shrink-0" style={{ color: "#FFAA00" }} />
+                  <span style={{ color: "rgba(255,255,255,0.9)", fontSize: "0.95rem" }}>{point}</span>
                 </li>
               ))}
             </ul>
@@ -127,10 +127,10 @@ export function Uniqueness() {
             <a
               href="#services"
               onClick={(e) => { e.preventDefault(); document.querySelector("#services")?.scrollIntoView({ behavior: "smooth" }); }}
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-full font-semibold text-sm transition-all duration-200 hover:bg-[#0e5430] hover:text-white"
-              style={{ border: "2px solid #0e5430", color: "#0e5430" }}
+              className="inline-flex items-center gap-2 px-8 py-4 rounded-full font-bold text-sm transition-all duration-300 hover:scale-105 shadow-xl"
+              style={{ backgroundColor: "#FFAA00", color: "#0e5430" }}
             >
-              Learn More About Our Services
+              Explore Our Services
             </a>
           </div>
         </div>
