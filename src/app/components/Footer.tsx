@@ -10,10 +10,10 @@ const quickLinks = [
 ];
 
 const socials = [
-  { Icon: Facebook, label: "Facebook", href: "#" },
-  { Icon: Twitter, label: "Twitter", href: "#" },
-  { Icon: Linkedin, label: "LinkedIn", href: "#" },
-  { Icon: Instagram, label: "Instagram", href: "#" },
+  { icon: "/icons8-gmail-48.png", label: "Gmail", href: "mailto:info@livucare.rw" },
+  { icon: "/icons8-x-50.png", label: "X (Twitter)", href: "#" },
+  { icon: "/icons8-linkedin-48.png", label: "LinkedIn", href: "#" },
+  { icon: "/icons8-instagram-24.png", label: "Instagram", href: "#" },
 ];
 
 export function Footer() {
@@ -70,17 +70,17 @@ export function Footer() {
             </p>
             {/* Social Icons */}
             <div className="flex gap-3">
-              {socials.map(({ Icon, label, href }) => (
+              {socials.map(({ icon, label, href }) => (
                 <a
                   key={label}
                   href={href}
                   aria-label={label}
                   className="w-9 h-9 rounded-full flex items-center justify-center transition-all duration-200 hover:scale-110"
-                  style={{ backgroundColor: "rgba(255,255,255,0.12)", color: "white" }}
+                  style={{ backgroundColor: "rgba(255,255,255,0.12)" }}
                   onMouseEnter={(e) => (e.currentTarget.style.backgroundColor = "#c9a84c")}
                   onMouseLeave={(e) => (e.currentTarget.style.backgroundColor = "rgba(255,255,255,0.12)")}
                 >
-                  <Icon size={15} />
+                  <img src={icon} alt={label} className="w-5 h-5 object-contain" />
                 </a>
               ))}
             </div>
@@ -129,7 +129,7 @@ export function Footer() {
                 </span>
               </li>
               <li className="flex items-start gap-3">
-                <Mail size={16} className="mt-0.5 shrink-0" style={{ color: "#c9a84c" }} />
+                <img src="/icons8-gmail-48.png" alt="Email" className="w-4 h-4 mt-0.5 shrink-0 object-contain" />
                 <a
                   href="mailto:info@livucare.rw"
                   className="text-sm transition-colors"

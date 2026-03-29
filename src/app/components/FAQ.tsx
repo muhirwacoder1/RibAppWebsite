@@ -1,5 +1,5 @@
 import { useRef, useEffect, useState } from "react";
-import { Plus, Minus } from "lucide-react";
+import { Plus, Minus, Headset, MessageCircle } from "lucide-react";
 
 const faqs = [
   {
@@ -52,90 +52,148 @@ export function FAQ() {
       className="py-20 md:py-28"
       style={{ backgroundColor: "white", fontFamily: "'Century Gothic', 'AppleGothic', 'Nunito', sans-serif" }}
     >
-      <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div
           className={`text-center mb-14 transition-all duration-700 ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"}`}
         >
           <span
-            className="inline-block text-xs font-semibold uppercase tracking-widest px-3 py-1 rounded-full mb-4"
-            style={{ backgroundColor: "#e8f5ee", color: "#0e5430" }}
+            className="inline-block text-sm md:text-base font-bold uppercase tracking-widest px-4 py-2 rounded-full mb-4"
+            style={{ backgroundColor: "#e8f5ee", color: "#FFAA00" }}
           >
             Got Questions?
           </span>
           <h2 style={{ fontSize: "clamp(1.8rem, 3.5vw, 2.6rem)", fontWeight: 800, color: "#1a1a1a" }}>
             Frequently Asked Questions
           </h2>
-          <p className="mt-3 mx-auto" style={{ color: "#666", maxWidth: "500px", lineHeight: "1.7" }}>
+          <p className="mt-3 mx-auto" style={{ color: "#111", maxWidth: "500px", lineHeight: "1.7" }}>
             Everything you need to know about LIVU Care and our services.
           </p>
         </div>
 
-        {/* Accordion */}
-        <div
-          className={`space-y-3 transition-all duration-700 delay-200 ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}
-        >
-          {faqs.map((faq, i) => (
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
+          <div className="lg:col-span-2 flex flex-col h-full">
+            {/* Accordion */}
             <div
-              key={faq.question}
-              className="rounded-2xl overflow-hidden transition-all duration-300"
-              style={{
-                border: openIndex === i ? "1.5px solid #0e5430" : "1.5px solid #e8f5ee",
-                backgroundColor: openIndex === i ? "#f9fdfb" : "white",
-              }}
+              className={`space-y-4 transition-all duration-700 delay-200 ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}
             >
-              <button
-                onClick={() => toggle(i)}
-                className="w-full flex items-center justify-between px-6 py-5 text-left transition-all duration-200 hover:bg-[#e8f5ee]/40"
-                aria-expanded={openIndex === i}
-              >
-                <span
-                  className="font-semibold pr-4"
-                  style={{ color: openIndex === i ? "#0e5430" : "#1a1a1a", fontSize: "0.97rem" }}
-                >
-                  {faq.question}
-                </span>
+              {faqs.map((faq, i) => (
                 <div
-                  className="w-8 h-8 rounded-full flex items-center justify-center shrink-0 transition-all duration-200"
+                  key={faq.question}
+                  className="rounded-2xl overflow-hidden transition-all duration-300"
                   style={{
-                    backgroundColor: openIndex === i ? "#0e5430" : "#e8f5ee",
-                    color: openIndex === i ? "white" : "#0e5430",
+                    border: openIndex === i ? "1.5px solid #0e5430" : "1.5px solid #e8f5ee",
+                    backgroundColor: openIndex === i ? "#f9fdfb" : "white",
                   }}
                 >
-                  {openIndex === i ? <Minus size={16} /> : <Plus size={16} />}
-                </div>
-              </button>
+                  <button
+                    onClick={() => toggle(i)}
+                    className="w-full flex items-center justify-between px-6 py-5 text-left transition-all duration-200 hover:bg-[#e8f5ee]/40"
+                    aria-expanded={openIndex === i}
+                  >
+                    <span
+                      className="font-semibold pr-4"
+                      style={{ color: openIndex === i ? "#0e5430" : "#1a1a1a", fontSize: "0.97rem" }}
+                    >
+                      {faq.question}
+                    </span>
+                    <div
+                      className="w-8 h-8 rounded-full flex items-center justify-center shrink-0 transition-all duration-200"
+                      style={{
+                        backgroundColor: openIndex === i ? "#0e5430" : "#e8f5ee",
+                        color: openIndex === i ? "white" : "#0e5430",
+                      }}
+                    >
+                      {openIndex === i ? <Minus size={16} /> : <Plus size={16} />}
+                    </div>
+                  </button>
 
-              <div
-                className="overflow-hidden transition-all duration-300 ease-in-out"
-                style={{
-                  maxHeight: openIndex === i ? "300px" : "0px",
-                  opacity: openIndex === i ? 1 : 0,
-                }}
-              >
-                <p className="px-6 pb-6 leading-relaxed" style={{ color: "#555", fontSize: "0.93rem", lineHeight: "1.8" }}>
-                  {faq.answer}
-                </p>
+                  <div
+                    className="overflow-hidden transition-all duration-300 ease-in-out"
+                    style={{
+                      maxHeight: openIndex === i ? "300px" : "0px",
+                      opacity: openIndex === i ? 1 : 0,
+                    }}
+                  >
+                    <p className="px-6 pb-6 leading-relaxed" style={{ color: "#111", fontSize: "0.93rem", lineHeight: "1.8" }}>
+                      {faq.answer}
+                    </p>
+                  </div>
+                </div>
+              ))}
+            </div>
+
+            {/* CTA */}
+            <div
+              className={`text-center mt-10 lg:mt-12 transition-all duration-700 delay-400 ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"}`}
+            >
+              <p style={{ color: "#111", fontSize: "0.95rem" }}>
+                Still have questions?{" "}
+                <a
+                  href="#footer"
+                  onClick={(e) => { e.preventDefault(); document.querySelector("#footer")?.scrollIntoView({ behavior: "smooth" }); }}
+                  className="font-semibold underline underline-offset-2 transition-colors"
+                  style={{ color: "#0e5430" }}
+                >
+                  Contact our team
+                </a>
+              </p>
+            </div>
+          </div>
+
+          {/* Contact Info Card */}
+          <div
+            className={`lg:col-span-1 bg-[#0e5430] text-white rounded-[2rem] p-8 lg:p-10 shadow-xl flex flex-col h-full transition-all duration-700 delay-300 ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}
+          >
+            <h3 className="text-2xl font-bold mb-8" style={{ fontFamily: "'Century Gothic', 'AppleGothic', 'Nunito', sans-serif" }}>
+              Hi! We are always here<br/>to help you.
+            </h3>
+            
+            <div className="space-y-4 mb-auto">
+              {/* Hotline */}
+              <div className="bg-white/10 rounded-2xl p-5 flex items-center gap-4 transition-all duration-300 hover:bg-white/15">
+                <div className="w-12 h-12 rounded-full flex items-center justify-center bg-white/10 shrink-0">
+                  <Headset className="w-6 h-6 text-white" />
+                </div>
+                <div>
+                  <p className="text-sm text-white/70 mb-1 font-medium">Hotline:</p>
+                  <p className="font-semibold">+250 788 000 000</p>
+                </div>
+              </div>
+
+              {/* SMS / Whatsapp */}
+              <div className="bg-white/10 rounded-2xl p-5 flex items-center gap-4 transition-all duration-300 hover:bg-white/15">
+                <div className="w-12 h-12 rounded-full flex items-center justify-center bg-white/10 shrink-0">
+                  <MessageCircle className="w-6 h-6 text-white" />
+                </div>
+                <div>
+                  <p className="text-sm text-white/70 mb-1 font-medium">SMS / Whatsapp</p>
+                  <p className="font-semibold">+250 788 000 000</p>
+                </div>
+              </div>
+
+              {/* Email */}
+              <div className="bg-white/10 rounded-2xl p-5 flex items-center gap-4 transition-all duration-300 hover:bg-white/15">
+                <div className="w-12 h-12 rounded-full flex items-center justify-center bg-white/10 shrink-0">
+                  <img src="/icons8-gmail-48.png" alt="Email" className="w-6 h-6 object-contain" />
+                </div>
+                <div>
+                  <p className="text-sm text-white/70 mb-1 font-medium">Email:</p>
+                  <p className="font-semibold break-all">info@livucare.rw</p>
+                </div>
               </div>
             </div>
-          ))}
-        </div>
 
-        {/* CTA */}
-        <div
-          className={`text-center mt-12 transition-all duration-700 delay-400 ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"}`}
-        >
-          <p style={{ color: "#666", fontSize: "0.95rem" }}>
-            Still have questions?{" "}
-            <a
-              href="#footer"
-              onClick={(e) => { e.preventDefault(); document.querySelector("#footer")?.scrollIntoView({ behavior: "smooth" }); }}
-              className="font-semibold underline underline-offset-2 transition-colors"
-              style={{ color: "#0e5430" }}
-            >
-              Contact our team
-            </a>
-          </p>
+            <div className="pt-8 mt-8 border-t border-white/10">
+              <p className="text-sm font-bold mb-4">Connect with us</p>
+              <div className="flex gap-4">
+                <a href="mailto:info@livucare.rw" className="w-10 h-10 rounded-full flex items-center justify-center bg-white/10 text-white hover:bg-[#c9a84c] transition-all"><img src="/icons8-gmail-48.png" alt="Gmail" className="w-6 h-6 object-contain" /></a>
+                <a href="#" className="w-10 h-10 rounded-full flex items-center justify-center bg-white/10 text-white hover:bg-[#c9a84c] transition-all"><img src="/icons8-instagram-24.png" alt="Instagram" className="w-6 h-6 object-contain" /></a>
+                <a href="#" className="w-10 h-10 rounded-full flex items-center justify-center bg-white/10 text-white hover:bg-[#c9a84c] transition-all"><img src="/icons8-linkedin-48.png" alt="LinkedIn" className="w-6 h-6 object-contain" /></a>
+                <a href="#" className="w-10 h-10 rounded-full flex items-center justify-center bg-white/10 text-white hover:bg-[#c9a84c] transition-all"><img src="/icons8-x-50.png" alt="X" className="w-6 h-6 object-contain" /></a>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>

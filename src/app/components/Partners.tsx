@@ -1,29 +1,18 @@
 import { useEffect, useRef } from "react";
+import urLogo from "../../assets/logo_for_ur.jpg";
+import bridgeAfricaLogo from "../../assets/bridge africa.png";
+import cebeLogo from "../../assets/cebe logo.png";
 
 const partners = [
-  { name: "University of Rwanda", abbr: "UR" },
-  { name: "Bridge of Africa", abbr: "BOA" },
-  { name: "CEBE", abbr: "CEBE" },
-  { name: "Rwanda Biomedical Centre", abbr: "RBC" },
-  { name: "Ministry of Health Rwanda", abbr: "MoH" },
-  { name: "Africa Health Innovation", abbr: "AHI" },
+  { name: "University of Rwanda", logo: urLogo },
+  { name: "Bridge of Africa", logo: bridgeAfricaLogo },
+  { name: "CEBE", logo: cebeLogo },
 ];
 
-function PartnerLogo({ name, abbr }: { name: string; abbr: string }) {
+function PartnerLogo({ name, logo }: { name: string; logo: string }) {
   return (
-    <div
-      className="flex items-center gap-3 px-8 py-4 rounded-xl mx-4 shrink-0 transition-all duration-200"
-      style={{ backgroundColor: "white", border: "1px solid #e8f5ee" }}
-    >
-      <div
-        className="w-10 h-10 rounded-full flex items-center justify-center text-xs font-bold text-white shrink-0"
-        style={{ backgroundColor: "#0e5430" }}
-      >
-        {abbr.slice(0, 2)}
-      </div>
-      <span className="text-sm font-semibold whitespace-nowrap" style={{ color: "#1a1a1a" }}>
-        {name}
-      </span>
+    <div className="flex items-center justify-center px-8 py-6 mx-8 shrink-0 transition-all duration-200">
+      <img src={logo} alt={`${name} logo`} className="w-48 h-32 object-contain shrink-0" />
     </div>
   );
 }
@@ -58,8 +47,8 @@ export function Partners() {
       style={{ backgroundColor: "#f5f5f5", borderTop: "1px solid #e0e0e0", borderBottom: "1px solid #e0e0e0" }}
     >
       <p
-        className="text-center text-xs font-semibold uppercase tracking-widest mb-8"
-        style={{ color: "#0e5430" }}
+        className="text-center text-sm md:text-base font-bold uppercase tracking-widest mb-8"
+        style={{ color: "#FFAA00" }}
       >
         Our Trusted Partners
       </p>
@@ -70,7 +59,7 @@ export function Partners() {
           style={{ width: "max-content" }}
         >
           {doubled.map((p, i) => (
-            <PartnerLogo key={`${p.abbr}-${i}`} name={p.name} abbr={p.abbr} />
+            <PartnerLogo key={`${p.name}-${i}`} name={p.name} logo={p.logo} />
           ))}
         </div>
       </div>

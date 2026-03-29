@@ -1,9 +1,9 @@
 import { useRef, useEffect, useState } from "react";
 import { ArrowRight } from "lucide-react";
-import certifiedIcon from "figma:asset/6abee1f98aba492b416df1374fb8360112aa0e4b.png";
-import mobileIcon from "figma:asset/7071564a2667d6f428845ff22484600989ac047b.png";
-import familyIcon from "figma:asset/8b13dd5875b2821bfdad8166b4135028557e3454.png";
-import communityIcon from "figma:asset/d080b951469e222e0c306cee54ee37db0d487e2b.png";
+import certifiedIcon from "../../assets/6abee1f98aba492b416df1374fb8360112aa0e4b.png";
+import mobileIcon from "../../assets/7071564a2667d6f428845ff22484600989ac047b.png";
+import familyIcon from "../../assets/8b13dd5875b2821bfdad8166b4135028557e3454.png";
+import communityIcon from "../../assets/d080b951469e222e0c306cee54ee37db0d487e2b.png";
 
 export function WhoWeAre() {
   const ref = useRef<HTMLDivElement>(null);
@@ -31,8 +31,8 @@ export function WhoWeAre() {
             className={`transition-all duration-700 ${visible ? "opacity-100 translate-x-0" : "opacity-0 -translate-x-8"}`}
           >
             <span
-              className="inline-block text-xs font-semibold uppercase tracking-widest px-3 py-1 rounded-full mb-4"
-              style={{ backgroundColor: "#0e5430", color: "white" }}
+              className="inline-block text-sm md:text-base font-bold uppercase tracking-widest px-4 py-2 rounded-full mb-4"
+              style={{ backgroundColor: "#0e5430", color: "#FFAA00" }}
             >
               Who We Are
             </span>
@@ -41,7 +41,7 @@ export function WhoWeAre() {
               <span style={{ color: "#0e5430" }}>Home-Based Care</span>{" "}
               Across Africa
             </h2>
-            <p className="mb-8" style={{ color: "#3a3a3a", lineHeight: "1.8", fontSize: "1rem" }}>
+            <p className="mb-8" style={{ color: "#111", lineHeight: "1.8", fontSize: "1rem" }}>
               LIVU Care is a Rwanda-based digital rehabilitation organization advancing inclusive,
               home-based care through mobile technology, caregiver empowerment, and community
               support—helping people with disabilities live more independent, connected lives.

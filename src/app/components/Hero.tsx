@@ -17,62 +17,54 @@ export function Hero() {
   return (
     <section
       id="home"
-      className="relative min-h-screen flex items-center justify-center overflow-hidden"
+      className="relative min-h-[80vh] flex items-center justify-center overflow-hidden"
     >
       {/* Video Background */}
       <div className="absolute inset-0 z-0">
         <div
           className="absolute inset-0 z-10"
-          style={{ background: "rgba(14, 84, 48, 0.72)" }}
+          style={{ background: "rgba(0, 0, 0, 0.6)" }}
         />
-        <img
-          src="https://images.unsplash.com/photo-1683274104917-9e496e49eabb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1920"
-          alt="Rehabilitation background"
+        <video
+          autoPlay
+          loop
+          muted
+          playsInline
+          poster="/hero-image.jpg"
           className="w-full h-full object-cover"
-        />
+        >
+          <source src="/hero-video.mp4" type="video/mp4" />
+        </video>
       </div>
 
       {/* Content */}
       <div
-        className="relative z-20 max-w-4xl mx-auto px-4 sm:px-6 text-center"
+        className="relative z-20 max-w-4xl mx-auto px-4 sm:px-6 text-center mt-20 md:mt-28"
         style={{ fontFamily: "'Century Gothic', 'AppleGothic', 'Nunito', sans-serif" }}
       >
-        {/* Badge */}
-        <div
-          className={`inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-sm font-medium mb-6 transition-all duration-700 ${
-            loaded ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
-          }`}
-          style={{ backgroundColor: "rgba(201, 168, 76, 0.25)", color: "#c9a84c", border: "1px solid rgba(201, 168, 76, 0.4)" }}
-        >
-          <span className="w-2 h-2 rounded-full animate-pulse" style={{ backgroundColor: "#c9a84c" }} />
-          Rwanda's Digital Rehabilitation Platform
-        </div>
 
         <h1
-          className={`text-white mb-6 transition-all duration-700 delay-150 ${
-            loaded ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
-          }`}
-          style={{ fontSize: "clamp(2rem, 5vw, 3.5rem)", lineHeight: "1.15", fontWeight: 800 }}
+          className={`text-white mb-6 transition-all duration-700 delay-150 ${loaded ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
+            }`}
+          style={{ fontSize: "clamp(1.75rem, 4.5vw, 3rem)", lineHeight: "1.15", fontWeight: 800 }}
         >
           Transforming Home Rehabilitation Through{" "}
-          <span style={{ color: "#c9a84c" }}>Digital Innovation</span> in Africa
+          <span style={{ color: "#FFAA00" }}>Digital Innovation</span> in Rwanda
         </h1>
 
         <p
-          className={`text-white/80 mx-auto mb-10 transition-all duration-700 delay-300 ${
-            loaded ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
-          }`}
-          style={{ fontSize: "clamp(0.95rem, 2vw, 1.15rem)", lineHeight: "1.75", maxWidth: "680px" }}
+          className={`text-white/80 mx-auto mb-10 transition-all duration-700 delay-300 ${loaded ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
+            }`}
+          style={{ fontSize: "clamp(0.85rem, 1.5vw, 1.05rem)", lineHeight: "1.75", maxWidth: "680px" }}
         >
           LIVU Care empowers people with disabilities to live with dignity and independence
-          by bringing affordable, accessible rehabilitation into the heart of their homes—supporting
+          by bringing affordable, accessible rehabilitation into the heart of their homes supporting
           not just individuals, but the families and communities around them.
         </p>
 
         <div
-          className={`flex flex-col sm:flex-row items-center justify-center gap-4 transition-all duration-700 delay-500 ${
-            loaded ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
-          }`}
+          className={`flex flex-col sm:flex-row items-center justify-center gap-4 mb-16 md:mb-24 transition-all duration-700 delay-500 ${loaded ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
+            }`}
         >
           <a
             href="#services"
@@ -92,23 +84,6 @@ export function Hero() {
           </a>
         </div>
 
-        {/* Stats */}
-        <div
-          className={`mt-16 grid grid-cols-3 gap-6 max-w-lg mx-auto transition-all duration-700 delay-700 ${
-            loaded ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
-          }`}
-        >
-          {[
-            { value: "500+", label: "Patients Served" },
-            { value: "12+", label: "Partner Clinics" },
-            { value: "7", label: "Districts Reached" },
-          ].map((stat) => (
-            <div key={stat.label} className="text-center">
-              <div className="text-2xl font-bold text-white">{stat.value}</div>
-              <div className="text-xs text-white/70 mt-1">{stat.label}</div>
-            </div>
-          ))}
-        </div>
       </div>
 
       {/* Scroll indicator */}

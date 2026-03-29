@@ -142,11 +142,11 @@ export function Testimonials() {
             {/* Heading */}
             <h2
               className="mb-2"
-              style={{ fontSize: "clamp(1.8rem, 3.5vw, 2.6rem)", fontWeight: 800, color: "#1a1a1a" }}
+              style={{ fontSize: "clamp(2.2rem, 4.5vw, 3.2rem)", fontWeight: 800, color: "#FFAA00" }}
             >
               Testimonials
             </h2>
-            <p className="mb-8" style={{ color: "#666", lineHeight: "1.6", fontSize: "0.95rem" }}>
+            <p className="mb-8" style={{ color: "#111", lineHeight: "1.6", fontSize: "0.95rem" }}>
               Real stories from families, caregivers, and clinicians across Rwanda.
             </p>
 
@@ -167,7 +167,7 @@ export function Testimonials() {
             >
               <p
                 className="mb-6"
-                style={{ color: "#333", lineHeight: "1.85", fontSize: "clamp(0.92rem, 1.5vw, 1.05rem)" }}
+                style={{ color: "#111", lineHeight: "1.85", fontSize: "clamp(0.92rem, 1.5vw, 1.05rem)" }}
               >
                 {t.quote}
               </p>

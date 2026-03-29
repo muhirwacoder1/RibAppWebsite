@@ -5,25 +5,25 @@ const services = [
   {
     title: "Digital Rehabilitation",
     description: "Access certified physiotherapy programs via our mobile app — guided exercises, progress tracking, and video consultations from any location in Rwanda.",
-    image: "https://images.unsplash.com/photo-1663153204592-24da1124205f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=800",
+    image: "/SERVISES/image-6.png",
     accent: "#c9a84c",
   },
   {
     title: "Home-Based Care",
     description: "Our specialists bring rehabilitation directly to your home, ensuring safe, comfortable recovery in a familiar environment with professional oversight.",
-    image: "https://images.unsplash.com/photo-1563932127565-699eeea1e17a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=800",
+    image: "/SERVISES/image-4.png",
     accent: "#0e5430",
   },
   {
     title: "Caregiver Empowerment",
     description: "Structured training programs equip family members and professional caregivers with the skills needed to support rehabilitation confidently.",
-    image: "https://images.unsplash.com/photo-1616992873922-94702fd40c94?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=800",
+    image: "/SERVISES/image-3.png",
     accent: "#0e5430",
   },
   {
     title: "Online Consultation",
     description: "Instant access to licensed therapists and healthcare professionals through secure video calls, chat, and remote monitoring tools.",
-    image: "https://images.unsplash.com/photo-1758691461916-dc7894eb8f94?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=800",
+    image: "/SERVISES/image-5.png",
     accent: "#0e5430",
   },
 ];
@@ -151,15 +151,15 @@ export function Services() {
         >
           <div>
             <span
-              className="inline-block text-xs font-semibold uppercase tracking-widest px-3 py-1 rounded-full mb-4"
-              style={{ backgroundColor: "#e8f5ee", color: "#0e5430" }}
+              className="inline-block text-sm md:text-base font-bold uppercase tracking-widest px-4 py-2 rounded-full mb-4"
+              style={{ backgroundColor: "#e8f5ee", color: "#FFAA00" }}
             >
               What We Offer
             </span>
             <h2 style={{ fontSize: "clamp(1.8rem, 3.5vw, 2.6rem)", fontWeight: 800, color: "#1a1a1a" }}>
               Our Services
             </h2>
-            <p className="mt-3" style={{ color: "#666", maxWidth: "480px", lineHeight: "1.7" }}>
+            <p className="mt-3" style={{ color: "#111", maxWidth: "480px", lineHeight: "1.7" }}>
               Comprehensive rehabilitation solutions tailored for individuals, families, and communities across Rwanda.
             </p>
           </div>
@@ -181,7 +181,7 @@ export function Services() {
 
         {/* Cards row — scrollable on mobile */}
         <div
-          className="flex gap-4 overflow-x-auto pb-4"
+          className="flex md:justify-center gap-4 md:gap-8 overflow-x-auto pb-4"
           style={{ scrollbarWidth: "none", msOverflowStyle: "none" }}
         >
           {services.map((service, i) => (
@@ -199,7 +199,7 @@ export function Services() {
 
         {/* Dot indicators */}
         <div
-          className={`flex items-center gap-2 mt-8 transition-all duration-700 delay-500 ${
+          className={`flex justify-center items-center gap-2 mt-8 transition-all duration-700 delay-500 ${
             visible ? "opacity-100" : "opacity-0"
           }`}
         >

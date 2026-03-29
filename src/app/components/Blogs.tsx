@@ -57,8 +57,8 @@ export function Blogs() {
         >
           <div>
             <span
-              className="inline-block text-xs font-semibold uppercase tracking-widest px-3 py-1 rounded-full mb-3"
-              style={{ backgroundColor: "#e8f5ee", color: "#0e5430" }}
+              className="inline-block text-sm md:text-base font-bold uppercase tracking-widest px-4 py-2 rounded-full mb-3"
+              style={{ backgroundColor: "#e8f5ee", color: "#FFAA00" }}
             >
               Knowledge Hub
             </span>
@@ -117,7 +117,7 @@ export function Blogs() {
                 <h3 className="mb-3 font-bold leading-snug" style={{ color: "#1a1a1a", fontSize: "1rem" }}>
                   {blog.title}
                 </h3>
-                <p className="text-sm mb-4 leading-relaxed" style={{ color: "#666" }}>
+                <p className="text-sm mb-4 leading-relaxed" style={{ color: "#111" }}>
                   {blog.excerpt}
                 </p>
 

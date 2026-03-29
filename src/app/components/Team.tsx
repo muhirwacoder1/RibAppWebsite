@@ -1,5 +1,5 @@
 import { useRef, useEffect, useState } from "react";
-import { Linkedin } from "lucide-react";
+
 
 const team = [
   {
@@ -73,15 +73,15 @@ export function Team() {
           className={`text-center mb-14 transition-all duration-700 ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"}`}
         >
           <span
-            className="inline-block text-xs font-semibold uppercase tracking-widest px-3 py-1 rounded-full mb-4"
-            style={{ backgroundColor: "#e8f5ee", color: "#0e5430" }}
+            className="inline-block text-sm md:text-base font-bold uppercase tracking-widest px-4 py-2 rounded-full mb-4"
+            style={{ backgroundColor: "#e8f5ee", color: "#FFAA00" }}
           >
             The People Behind LIVU Care
           </span>
           <h2 style={{ fontSize: "clamp(1.8rem, 3.5vw, 2.6rem)", fontWeight: 800, color: "#1a1a1a" }}>
             Meet Our Team
           </h2>
-          <p className="mt-3 mx-auto" style={{ color: "#666", maxWidth: "520px", lineHeight: "1.7" }}>
+          <p className="mt-3 mx-auto" style={{ color: "#111", maxWidth: "520px", lineHeight: "1.7" }}>
             A passionate team of healthcare professionals, technologists, and community advocates united by a shared mission.
           </p>
         </div>
@@ -157,7 +157,7 @@ export function Team() {
                     style={{ backgroundColor: "rgba(255,255,255,0.2)", color: "white" }}
                     onClick={(e) => e.stopPropagation()}
                   >
-                    <Linkedin size={13} />
+                    <img src="/icons8-linkedin-48.png" alt="LinkedIn" className="w-4 h-4 object-contain" />
                   </a>
                 </div>
               </div>

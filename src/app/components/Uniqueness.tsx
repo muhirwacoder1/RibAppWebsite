@@ -62,7 +62,7 @@ export function Uniqueness() {
               }}
             >
               <img
-                src="https://images.unsplash.com/photo-1756312177227-1dbdead7841f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=800"
+                src="/image 1.png"
                 alt="Person learning digital rehabilitation on phone"
                 className="w-full h-full object-cover"
               />
@@ -81,7 +81,7 @@ export function Uniqueness() {
               }}
             >
               <img
-                src="https://images.unsplash.com/photo-1553777907-f5dbbbb44d7c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=800"
+                src="/image2.png"
                 alt="LIVU Care team supporting the community"
                 className="w-full h-full object-cover"
               />
@@ -92,21 +92,7 @@ export function Uniqueness() {
               className="absolute -top-6 right-8 w-12 h-12 rotate-45 rounded-md -z-10"
               style={{ backgroundColor: "#e8f5ee", border: "2px solid #0e5430", opacity: 0.7 }}
             />
-            {/* Small gold badge */}
-            <div
-              className="absolute z-10 flex flex-col items-center justify-center rounded-2xl shadow-lg"
-              style={{
-                width: "88px",
-                height: "88px",
-                bottom: "26%",
-                left: "54%",
-                transform: "translate(-50%, 50%)",
-                backgroundColor: "#0e5430",
-              }}
-            >
-              <span className="text-white font-bold" style={{ fontSize: "1.4rem" }}>4+</span>
-              <span className="text-white/80 text-xs text-center leading-tight px-1">Years of Care</span>
-            </div>
+
           </div>
 
           {/* Text */}
@@ -114,8 +100,8 @@ export function Uniqueness() {
             className={`transition-all duration-700 delay-200 ${visible ? "opacity-100 translate-x-0" : "opacity-0 translate-x-8"}`}
           >
             <span
-              className="inline-block text-xs font-semibold uppercase tracking-widest px-3 py-1 rounded-full mb-4"
-              style={{ backgroundColor: "#e8f5ee", color: "#0e5430" }}
+              className="inline-block text-sm md:text-base font-bold uppercase tracking-widest px-4 py-2 rounded-full mb-4"
+              style={{ backgroundColor: "#e8f5ee", color: "#FFAA00" }}
             >
               What Makes Us Different
             </span>
@@ -123,7 +109,7 @@ export function Uniqueness() {
               Breaking Barriers in{" "}
               <span style={{ color: "#0e5430" }}>Home Rehabilitation</span>
             </h2>
-            <p className="mb-8" style={{ color: "#4a4a4a", lineHeight: "1.8", fontSize: "1rem" }}>
+            <p className="mb-8" style={{ color: "#111", lineHeight: "1.8", fontSize: "1rem" }}>
               Many families in Rwanda struggle with distance, cost, and limited rehab access.
               LIVU Care brings care home with digital guidance, caregiver training, and
               professional support — making rehabilitation accessible to everyone, everywhere.
@@ -133,7 +119,7 @@ export function Uniqueness() {
               {points.map((point) => (
                 <li key={point} className="flex items-start gap-3">
                   <CheckCircle2 size={20} className="mt-0.5 shrink-0" style={{ color: "#0e5430" }} />
-                  <span style={{ color: "#4a4a4a", fontSize: "0.95rem" }}>{point}</span>
+                  <span style={{ color: "#111", fontSize: "0.95rem" }}>{point}</span>
                 </li>
               ))}
             </ul>
