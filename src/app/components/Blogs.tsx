@@ -34,7 +34,7 @@ export function Blogs() {
       id="blogs"
       ref={ref}
       className="py-20 md:py-28"
-      style={{ backgroundColor: "white", fontFamily: "'Century Gothic', 'AppleGothic', 'Nunito', sans-serif" }}
+      style={{ backgroundColor: "#b77c00", fontFamily: "'Century Gothic', 'AppleGothic', 'Nunito', sans-serif" }}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
@@ -46,18 +46,18 @@ export function Blogs() {
           <div>
             <span
               className="inline-block text-sm md:text-base font-bold uppercase tracking-widest px-4 py-2 rounded-full mb-3"
-              style={{ backgroundColor: "#e8f5ee", color: "#FFAA00" }}
+              style={{ backgroundColor: "rgba(255,255,255,0.15)", color: "white", border: "1px solid rgba(255,255,255,0.2)" }}
             >
               Knowledge Hub
             </span>
-            <h2 style={{ fontSize: "clamp(1.8rem, 3.5vw, 2.6rem)", fontWeight: 800, color: "#1a1a1a" }}>
+            <h2 style={{ fontSize: "clamp(1.8rem, 3.5vw, 2.6rem)", fontWeight: 800, color: "white" }}>
               Latest Insights
             </h2>
           </div>
           <Link
             to="/blog"
             className="flex items-center gap-2 text-sm font-semibold group transition-colors hover:text-[#FFAA00]"
-            style={{ color: "#0e5430" }}
+            style={{ color: "white" }}
           >
             View All Articles
             <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
@@ -67,10 +67,10 @@ export function Blogs() {
         {/* Cards */}
         {loading ? (
           <div className="flex items-center justify-center h-48">
-            <p className="font-bold text-[#0e5430] animate-pulse">Loading latest articles...</p>
+            <p className="font-bold text-white animate-pulse">Loading latest articles...</p>
           </div>
         ) : blogs.length === 0 ? (
-          <div className="flex items-center justify-center h-48 bg-[#f9fdfb] rounded-2xl border-2 border-dashed border-[#e8f5ee]">
+          <div className="flex items-center justify-center h-48 bg-[#fffafa] rounded-2xl border-2 border-dashed border-[#fff5f5]">
             <p className="text-gray-500 font-medium">No articles published yet. Check back soon!</p>
           </div>
         ) : (
@@ -83,7 +83,7 @@ export function Blogs() {
                 }`}
                 style={{
                   backgroundColor: "white",
-                  border: "1px solid #e8f5ee",
+                  border: "1px solid #fff5f5",
                   transitionDelay: `${i * 120}ms`,
                 }}
               >
@@ -102,7 +102,7 @@ export function Blogs() {
                 <div className="p-6">
                   <div className="flex items-center justify-between mb-3">
                     <span
-                      className="text-xs font-semibold px-2.5 py-1 rounded-full text-[#c9a84c] bg-[#e8f5ee]"
+                      className="text-xs font-semibold px-2.5 py-1 rounded-full text-[#c9a84c] bg-[#fff5f5]"
                     >
                       {blog.category || "General"}
                     </span>
@@ -124,7 +124,7 @@ export function Blogs() {
                   <Link
                     to={`/blog/${blog.slug?.current}`}
                     className="inline-flex items-center gap-1.5 text-sm font-semibold group/link"
-                    style={{ color: "#0e5430" }}
+                    style={{ color: "#82281a" }}
                   >
                     Read More
                     <ArrowRight size={14} className="group-hover/link:translate-x-1 transition-transform" />

@@ -37,7 +37,7 @@ export function Footer() {
     <footer
       id="footer"
       style={{
-        backgroundColor: "#0e5430",
+        backgroundColor: "#82281a",
         fontFamily: "'Century Gothic', 'AppleGothic', 'Nunito', sans-serif",
       }}
     >

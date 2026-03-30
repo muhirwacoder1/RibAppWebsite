@@ -70,7 +70,7 @@ export function Hero() {
             href="#services"
             onClick={(e) => { e.preventDefault(); document.querySelector("#services")?.scrollIntoView({ behavior: "smooth" }); }}
             className="px-8 py-3.5 rounded-full font-semibold text-base transition-all duration-200 hover:shadow-xl hover:scale-105"
-            style={{ backgroundColor: "white", color: "#0e5430" }}
+            style={{ backgroundColor: "white", color: "#82281a" }}
           >
             Get Started
           </a>

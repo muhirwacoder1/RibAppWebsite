@@ -98,7 +98,7 @@ export function Testimonials() {
                 top: "-8px",
                 left: "50%",
                 transform: "translateX(-50%)",
-                backgroundColor: "#0e5430",
+                backgroundColor: "#82281a",
                 borderRadius: "6px 6px 0 0",
               }}
             />
@@ -131,7 +131,7 @@ export function Testimonials() {
                 bottom: "-8px",
                 left: "50%",
                 transform: "translateX(-50%)",
-                backgroundColor: "#0e5430",
+                backgroundColor: "#82281a",
                 borderRadius: "0 0 6px 6px",
               }}
             />
@@ -151,9 +151,9 @@ export function Testimonials() {
             </p>
 
             {/* Opening quote mark */}
-            <div style={{ color: "#0e5430", lineHeight: 1 }}>
+            <div style={{ color: "#82281a", lineHeight: 1 }}>
               <svg width="40" height="32" viewBox="0 0 40 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M0 32V19.2C0 13.0667 1.6 8.26667 4.8 4.8C8 1.33333 12.5333 0 18.4 0V6.4C15.4667 6.4 13.2 7.2 11.6 8.8C10 10.4 9.2 12.8 9.2 16H16V32H0ZM24 32V19.2C24 13.0667 25.6 8.26667 28.8 4.8C32 1.33333 36.5333 0 42.4 0V6.4C39.4667 6.4 37.2 7.2 35.6 8.8C34 10.4 33.2 12.8 33.2 16H40V32H24Z" fill="#0e5430" fillOpacity="0.15"/>
+                <path d="M0 32V19.2C0 13.0667 1.6 8.26667 4.8 4.8C8 1.33333 12.5333 0 18.4 0V6.4C15.4667 6.4 13.2 7.2 11.6 8.8C10 10.4 9.2 12.8 9.2 16H16V32H0ZM24 32V19.2C24 13.0667 25.6 8.26667 28.8 4.8C32 1.33333 36.5333 0 42.4 0V6.4C39.4667 6.4 37.2 7.2 35.6 8.8C34 10.4 33.2 12.8 33.2 16H40V32H24Z" fill="#82281a" fillOpacity="0.15"/>
               </svg>
             </div>
 
@@ -184,9 +184,9 @@ export function Testimonials() {
                 </div>
 
                 {/* Closing quote mark */}
-                <div style={{ color: "#0e5430", lineHeight: 1 }}>
+                <div style={{ color: "#82281a", lineHeight: 1 }}>
                   <svg width="40" height="32" viewBox="0 0 40 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M40 0V12.8C40 18.9333 38.4 23.7333 35.2 27.2C32 30.6667 27.4667 32 21.6 32V25.6C24.5333 25.6 26.8 24.8 28.4 23.2C30 21.6 30.8 19.2 30.8 16H24V0H40ZM16 0V12.8C16 18.9333 14.4 23.7333 11.2 27.2C8 30.6667 3.46667 32 -2.4 32V25.6C0.533333 25.6 2.8 24.8 4.4 23.2C6 21.6 6.8 19.2 6.8 16H0V0H16Z" fill="#0e5430" fillOpacity="0.15"/>
+                    <path d="M40 0V12.8C40 18.9333 38.4 23.7333 35.2 27.2C32 30.6667 27.4667 32 21.6 32V25.6C24.5333 25.6 26.8 24.8 28.4 23.2C30 21.6 30.8 19.2 30.8 16H24V0H40ZM16 0V12.8C16 18.9333 14.4 23.7333 11.2 27.2C8 30.6667 3.46667 32 -2.4 32V25.6C0.533333 25.6 2.8 24.8 4.4 23.2C6 21.6 6.8 19.2 6.8 16H0V0H16Z" fill="#82281a" fillOpacity="0.15"/>
                   </svg>
                 </div>
               </div>
@@ -197,7 +197,7 @@ export function Testimonials() {
               <button
                 onClick={() => navigate("prev")}
                 className="w-11 h-11 rounded-full flex items-center justify-center transition-all duration-200 hover:scale-105"
-                style={{ border: "2px solid #0e5430", color: "#0e5430", backgroundColor: "white" }}
+                style={{ border: "2px solid #82281a", color: "#82281a", backgroundColor: "white" }}
                 aria-label="Previous testimonial"
               >
                 <ChevronLeft size={18} />
@@ -205,7 +205,7 @@ export function Testimonials() {
               <button
                 onClick={() => navigate("next")}
                 className="w-11 h-11 rounded-full flex items-center justify-center transition-all duration-200 hover:scale-105"
-                style={{ backgroundColor: "#0e5430", color: "white" }}
+                style={{ backgroundColor: "#82281a", color: "white" }}
                 aria-label="Next testimonial"
               >
                 <ChevronRight size={18} />

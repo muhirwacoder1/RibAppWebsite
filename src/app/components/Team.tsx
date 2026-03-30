@@ -6,21 +6,21 @@ const team = [
     name: "Uwase Flora",
     role: "Chief Executive Officer",
     image: "/team/Screenshot 2026-03-29 111107.png",
-    bg: "#d4e8dc",
+    bg: "#fbeaea",
     linkedin: "https://www.linkedin.com/in/uwase-flora-006949281/",
   },
   {
     name: "Shemsa Patience",
     role: "Chief Operations Officer",
     image: "https://images.unsplash.com/photo-1772547397971-22935ae9e140?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600",
-    bg: "#e8f5ee",
+    bg: "#fff5f5",
     linkedin: "#",
   },
   {
     name: "Twizerimana Fannis",
     role: "Senior Consultant Physiotherapist",
     image: "https://images.unsplash.com/photo-1743896158768-ffbda6f2e9d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600",
-    bg: "#c9e0d4",
+    bg: "#fce4e4",
     linkedin: "#",
   },
   {
@@ -34,7 +34,7 @@ const team = [
     name: "Muhirwa Alex",
     role: "Software Developer",
     image: "https://images.unsplash.com/photo-1689857538296-b6e1a392a91d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600",
-    bg: "#ddeee4",
+    bg: "#fdf1f1",
     linkedin: "#",
   },
   {
@@ -72,7 +72,7 @@ export function Team() {
       id="team"
       ref={ref}
       className="py-20 md:py-28"
-      style={{ backgroundColor: "#f5f5f5", fontFamily: "'Century Gothic', 'AppleGothic', 'Nunito', sans-serif" }}
+      style={{ backgroundColor: "#b77c00", fontFamily: "'Century Gothic', 'AppleGothic', 'Nunito', sans-serif" }}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
@@ -81,14 +81,14 @@ export function Team() {
         >
           <span
             className="inline-block text-sm md:text-base font-bold uppercase tracking-widest px-4 py-2 rounded-full mb-4"
-            style={{ backgroundColor: "#e8f5ee", color: "#FFAA00" }}
+            style={{ backgroundColor: "#82281a", color: "white" }}
           >
             The People Behind LIVU Care
           </span>
-          <h2 style={{ fontSize: "clamp(1.8rem, 3.5vw, 2.6rem)", fontWeight: 800, color: "#1a1a1a" }}>
+          <h2 style={{ fontSize: "clamp(1.8rem, 3.5vw, 2.6rem)", fontWeight: 800, color: "white" }}>
             Meet Our Team
           </h2>
-          <p className="mt-3 mx-auto" style={{ color: "#111", maxWidth: "520px", lineHeight: "1.7" }}>
+          <p className="mt-3 mx-auto" style={{ color: "rgba(255,255,255,0.9)", maxWidth: "520px", lineHeight: "1.7" }}>
             A passionate team of healthcare professionals, technologists, and community advocates united by a shared mission.
           </p>
         </div>
@@ -115,7 +115,7 @@ export function Team() {
                   transition: "all 0.6s cubic-bezier(0.23, 1, 0.32, 1)",
                   backgroundColor: member.bg,
                   boxShadow: isActive
-                    ? "0 25px 60px rgba(14,84,48,0.3)"
+                    ? "0 25px 60px rgba(130,40,26,0.3)"
                     : "0 4px 20px rgba(0,0,0,0.06)",
                   transitionDelay: `${i * 30}ms`,
                 }}
@@ -137,7 +137,7 @@ export function Team() {
                   className="absolute inset-0 transition-all duration-500"
                   style={{
                     background: isActive
-                      ? "linear-gradient(to top, rgba(14,84,48,0.85) 0%, rgba(14,84,48,0.2) 45%, transparent 75%)"
+                      ? "linear-gradient(to top, rgba(130,40,26,0.85) 0%, rgba(130,40,26,0.2) 45%, transparent 75%)"
                       : "linear-gradient(to top, rgba(0,0,0,0.15) 0%, transparent 50%)",
                   }}
                 />

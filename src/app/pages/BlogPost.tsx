@@ -31,7 +31,7 @@ export default function BlogPost() {
   if (loading) {
     return (
       <div className="min-h-screen pt-32 pb-20 flex items-center justify-center bg-[#f5f5f5]" style={{ fontFamily: "'Century Gothic', 'AppleGothic', 'Nunito', sans-serif" }}>
-        <p className="text-xl font-bold text-[#0e5430] animate-pulse">Loading Article...</p>
+        <p className="text-xl font-bold text-[#82281a] animate-pulse">Loading Article...</p>
       </div>
     );
   }
@@ -40,7 +40,7 @@ export default function BlogPost() {
     return (
       <div className="min-h-screen pt-32 pb-20 flex flex-col items-center justify-center bg-[#f5f5f5]" style={{ fontFamily: "'Century Gothic', 'AppleGothic', 'Nunito', sans-serif" }}>
         <h2 className="text-3xl font-bold text-[#1a1a1a] mb-4">Post Not Found</h2>
-        <Link to="/" className="text-[#0e5430] font-bold border-b-2 border-[#FFAA00]">
+        <Link to="/" className="text-[#82281a] font-bold border-b-2 border-[#FFAA00]">
           Return to Home
         </Link>
       </div>
@@ -50,7 +50,7 @@ export default function BlogPost() {
   return (
     <article className="min-h-screen bg-white" style={{ fontFamily: "'Century Gothic', 'AppleGothic', 'Nunito', sans-serif" }}>
       {/* Header section with green background */}
-      <div className="pt-32 pb-16 px-4 sm:px-6 lg:px-8" style={{ backgroundColor: "#0e5430" }}>
+      <div className="pt-32 pb-16 px-4 sm:px-6 lg:px-8" style={{ backgroundColor: "#82281a" }}>
         <div className="max-w-4xl mx-auto">
           {/* Back button */}
           <Link
@@ -64,7 +64,7 @@ export default function BlogPost() {
           {/* Meta */}
           <div className="flex flex-wrap items-center gap-4 mb-6">
             <span
-              className="px-3 py-1.5 rounded-full text-xs font-bold tracking-wider uppercase bg-[#FFAA00] text-[#0e5430]"
+              className="px-3 py-1.5 rounded-full text-xs font-bold tracking-wider uppercase bg-[#FFAA00] text-[#82281a]"
             >
               {post.category || "General"}
             </span>
@@ -97,7 +97,7 @@ export default function BlogPost() {
         )}
 
         {/* Content Body */}
-        <div className="prose prose-lg md:prose-xl max-w-none prose-headings:font-bold prose-headings:text-[#0e5430] prose-a:text-[#FFAA00] prose-img:rounded-2xl">
+        <div className="prose prose-lg md:prose-xl max-w-none prose-headings:font-bold prose-headings:text-[#82281a] prose-a:text-[#FFAA00] prose-img:rounded-2xl">
           {post.body ? (
             <PortableText value={post.body} />
           ) : (

@@ -59,7 +59,7 @@ export function FAQ() {
         >
           <span
             className="inline-block text-sm md:text-base font-bold uppercase tracking-widest px-4 py-2 rounded-full mb-4"
-            style={{ backgroundColor: "#e8f5ee", color: "#FFAA00" }}
+            style={{ backgroundColor: "#82281a", color: "white" }}
           >
             Got Questions?
           </span>
@@ -82,26 +82,26 @@ export function FAQ() {
                   key={faq.question}
                   className="rounded-2xl overflow-hidden transition-all duration-300"
                   style={{
-                    border: openIndex === i ? "1.5px solid #0e5430" : "1.5px solid #e8f5ee",
-                    backgroundColor: openIndex === i ? "#f9fdfb" : "white",
+                    border: openIndex === i ? "1.5px solid #82281a" : "1.5px solid #fff5f5",
+                    backgroundColor: openIndex === i ? "#fffafa" : "white",
                   }}
                 >
                   <button
                     onClick={() => toggle(i)}
-                    className="w-full flex items-center justify-between px-6 py-5 text-left transition-all duration-200 hover:bg-[#e8f5ee]/40"
+                    className="w-full flex items-center justify-between px-6 py-5 text-left transition-all duration-200 hover:bg-[#fff5f5]/40"
                     aria-expanded={openIndex === i}
                   >
                     <span
                       className="font-semibold pr-4"
-                      style={{ color: openIndex === i ? "#0e5430" : "#1a1a1a", fontSize: "0.97rem" }}
+                      style={{ color: openIndex === i ? "#82281a" : "#1a1a1a", fontSize: "0.97rem" }}
                     >
                       {faq.question}
                     </span>
                     <div
                       className="w-8 h-8 rounded-full flex items-center justify-center shrink-0 transition-all duration-200"
                       style={{
-                        backgroundColor: openIndex === i ? "#0e5430" : "#e8f5ee",
-                        color: openIndex === i ? "white" : "#0e5430",
+                        backgroundColor: openIndex === i ? "#82281a" : "#fff5f5",
+                        color: openIndex === i ? "white" : "#82281a",
                       }}
                     >
                       {openIndex === i ? <Minus size={16} /> : <Plus size={16} />}
@@ -133,7 +133,7 @@ export function FAQ() {
                   href="#footer"
                   onClick={(e) => { e.preventDefault(); document.querySelector("#footer")?.scrollIntoView({ behavior: "smooth" }); }}
                   className="font-semibold underline underline-offset-2 transition-colors"
-                  style={{ color: "#0e5430" }}
+                  style={{ color: "#82281a" }}
                 >
                   Contact our team
                 </a>
@@ -143,7 +143,7 @@ export function FAQ() {
 
           {/* Contact Info Card */}
           <div
-            className={`lg:col-span-1 bg-[#0e5430] text-white rounded-[2rem] p-8 lg:p-10 shadow-xl flex flex-col h-full transition-all duration-700 delay-300 ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}
+            className={`lg:col-span-1 bg-[#82281a] text-white rounded-[2rem] p-8 lg:p-10 shadow-xl flex flex-col h-full transition-all duration-700 delay-300 ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}
           >
             <h3 className="text-2xl font-bold mb-8" style={{ fontFamily: "'Century Gothic', 'AppleGothic', 'Nunito', sans-serif" }}>
               Hi! We are always here<br/>to help you.

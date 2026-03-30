@@ -46,12 +46,14 @@ export function Partners() {
       className="py-12 overflow-hidden"
       style={{ backgroundColor: "#f5f5f5", borderTop: "1px solid #e0e0e0", borderBottom: "1px solid #e0e0e0" }}
     >
-      <p
-        className="text-center text-sm md:text-base font-bold uppercase tracking-widest mb-8"
-        style={{ color: "#FFAA00" }}
-      >
-        Our Trusted Partners
-      </p>
+      <div className="text-center mb-8">
+        <span
+          className="inline-block text-sm md:text-base font-bold uppercase tracking-widest px-4 py-2 rounded-full"
+          style={{ backgroundColor: "#82281a", color: "white" }}
+        >
+          Known by
+        </span>
+      </div>
       <div className="overflow-hidden">
         <div
           ref={scrollRef}

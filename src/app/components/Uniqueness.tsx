@@ -26,7 +26,7 @@ export function Uniqueness() {
       id="about"
       ref={ref}
       className="py-20 md:py-28"
-      style={{ backgroundColor: "#0e5430", fontFamily: "'Century Gothic', 'AppleGothic', 'Nunito', sans-serif" }}
+      style={{ backgroundColor: "#82281a", fontFamily: "'Century Gothic', 'AppleGothic', 'Nunito', sans-serif" }}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
@@ -101,7 +101,7 @@ export function Uniqueness() {
           >
             <span
               className="inline-block text-sm md:text-base font-bold uppercase tracking-widest px-4 py-2 rounded-full mb-4"
-              style={{ backgroundColor: "rgba(255,255,255,0.1)", color: "#FFAA00" }}
+              style={{ backgroundColor: "#b77c00", color: "white" }}
             >
               What Makes Us Different
             </span>
@@ -128,7 +128,7 @@ export function Uniqueness() {
               href="#services"
               onClick={(e) => { e.preventDefault(); document.querySelector("#services")?.scrollIntoView({ behavior: "smooth" }); }}
               className="inline-flex items-center gap-2 px-8 py-4 rounded-full font-bold text-sm transition-all duration-300 hover:scale-105 shadow-xl"
-              style={{ backgroundColor: "#FFAA00", color: "#0e5430" }}
+              style={{ backgroundColor: "#FFAA00", color: "#82281a" }}
             >
               Explore Our Services
             </a>

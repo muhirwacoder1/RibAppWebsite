@@ -115,6 +115,31 @@ const servicesData: Record<
     ],
     cta: "Book your first online consultation and access expert care from anywhere.",
   },
+  "assistive-devices": {
+    title: "Assistive Devices",
+    tagline: "High-quality rehabilitation equipment for independent living.",
+    heroImage: "/SERVISES/assistive-devices.png",
+    description:
+      "We provide access to a wide range of modern, durable assistive devices designed to support mobility and daily functioning. From customized wheelchairs and ergonomic crutches to specialized prosthetics, our devices are carefully selected to meet international quality standards while remaining accessible to African households.",
+    highlights: [
+      "Custom-fitted wheelchairs and mobility aids",
+      "Modern, lightweight crutches and walkers",
+      "Specialized prosthetics and orthotics",
+      "Maintenance and repair support services",
+      "Professional fitting and usage training",
+    ],
+    details: [
+      {
+        heading: "Quality & Durability",
+        text: "All our assistive devices are sourced from trusted manufacturers, ensuring long-lasting durability even in challenging environments. We prioritize lightweight, ergonomic designs that maximize patient comfort and independence.",
+      },
+      {
+        heading: "Expert Fitting",
+        text: "Providing an assistive device is only the first step. Our rehabilitation specialists conduct thorough assessments to ensure every device is perfectly fitted to the patient's unique biomechanics and lifestyle needs.",
+      },
+    ],
+    cta: "Explore our catalog of assistive devices and find the right support for your needs.",
+  },
 };
 
 const serviceKeys = Object.keys(servicesData);
@@ -144,7 +169,7 @@ export default function ServiceDetail() {
         <Link
           to="/#services"
           className="font-bold text-sm px-6 py-3 rounded-full transition-all hover:shadow-lg"
-          style={{ backgroundColor: "#0e5430", color: "white" }}
+          style={{ backgroundColor: "#82281a", color: "white" }}
         >
           Back to Services
         </Link>
@@ -175,7 +200,7 @@ export default function ServiceDetail() {
             className="absolute inset-0"
             style={{
               background:
-                "linear-gradient(135deg, rgba(14,84,48,0.92) 0%, rgba(14,84,48,0.7) 40%, rgba(0,0,0,0.5) 100%)",
+                "linear-gradient(135deg, rgba(130,40,26,0.92) 0%, rgba(130,40,26,0.7) 40%, rgba(0,0,0,0.5) 100%)",
             }}
           />
         </div>
@@ -235,7 +260,7 @@ export default function ServiceDetail() {
             <div className="lg:col-span-3">
               <span
                 className="inline-block text-xs font-bold uppercase tracking-widest px-3 py-1.5 rounded-full mb-6"
-                style={{ backgroundColor: "#e8f5ee", color: "#0e5430" }}
+                style={{ backgroundColor: "#fff5f5", color: "#82281a" }}
               >
                 Overview
               </span>
@@ -248,9 +273,9 @@ export default function ServiceDetail() {
             <div className="lg:col-span-2">
               <div
                 className="rounded-2xl p-8"
-                style={{ backgroundColor: "#f9fdfb", border: "1px solid #e8f5ee" }}
+                style={{ backgroundColor: "#faf6f5", border: "1px solid #fff5f5" }}
               >
-                <h3 className="font-bold mb-6" style={{ color: "#0e5430", fontSize: "1.05rem" }}>
+                <h3 className="font-bold mb-6" style={{ color: "#82281a", fontSize: "1.05rem" }}>
                   Key Features
                 </h3>
                 <ul className="space-y-4">
@@ -284,7 +309,7 @@ export default function ServiceDetail() {
               >
                 <div
                   className="w-12 h-12 rounded-2xl flex items-center justify-center mb-6"
-                  style={{ backgroundColor: i === 0 ? "#0e5430" : "#FFAA00" }}
+                  style={{ backgroundColor: i === 0 ? "#82281a" : "#FFAA00" }}
                 >
                   <span className="text-white font-extrabold text-lg">
                     {String(i + 1).padStart(2, "0")}
@@ -303,7 +328,7 @@ export default function ServiceDetail() {
       </section>
 
       {/* ═══════════════ CTA BANNER ═══════════════ */}
-      <section className="relative overflow-hidden py-20 md:py-28" style={{ backgroundColor: "#0e5430" }}>
+      <section className="relative overflow-hidden py-20 md:py-28" style={{ backgroundColor: "#82281a" }}>
         {/* Decorative circles */}
         <div
           className="absolute -top-20 -right-20 w-80 h-80 rounded-full opacity-10"
@@ -331,7 +356,7 @@ export default function ServiceDetail() {
             <a
               href="tel:+250788000000"
               className="inline-flex items-center gap-2 px-8 py-4 rounded-full font-bold text-sm transition-all hover:scale-105 hover:shadow-xl"
-              style={{ backgroundColor: "#FFAA00", color: "#0e5430" }}
+              style={{ backgroundColor: "#FFAA00", color: "#82281a" }}
             >
               <Phone className="w-4 h-4" />
               Call Us Now
@@ -359,9 +384,9 @@ export default function ServiceDetail() {
               >
                 <div
                   className="w-10 h-10 rounded-full flex items-center justify-center transition-colors"
-                  style={{ border: "2px solid #e8f5ee" }}
+                  style={{ border: "2px solid #fff5f5" }}
                 >
-                  <ArrowLeft className="w-4 h-4" style={{ color: "#0e5430" }} />
+                  <ArrowLeft className="w-4 h-4" style={{ color: "#82281a" }} />
                 </div>
                 <div>
                   <p className="text-xs uppercase tracking-wider font-semibold" style={{ color: "#999" }}>
@@ -400,9 +425,9 @@ export default function ServiceDetail() {
                 </div>
                 <div
                   className="w-10 h-10 rounded-full flex items-center justify-center transition-colors"
-                  style={{ border: "2px solid #e8f5ee" }}
+                  style={{ border: "2px solid #fff5f5" }}
                 >
-                  <ArrowRight className="w-4 h-4" style={{ color: "#0e5430" }} />
+                  <ArrowRight className="w-4 h-4" style={{ color: "#82281a" }} />
                 </div>
               </Link>
             ) : (

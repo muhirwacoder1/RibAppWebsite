@@ -62,7 +62,7 @@ export function Navbar() {
                 {link.label}
                 <span
                   className="absolute -bottom-1 left-0 w-0 h-0.5 group-hover:w-full transition-all duration-300"
-                  style={{ backgroundColor: scrolled ? "#0e5430" : "white" }}
+                  style={{ backgroundColor: scrolled ? "#82281a" : "white" }}
                 />
               </a>
             ))}
@@ -74,7 +74,7 @@ export function Navbar() {
               href="#contact"
               onClick={(e) => { e.preventDefault(); handleNavClick("#footer"); }}
               className="px-5 py-2.5 rounded-full text-sm font-semibold transition-all duration-300 hover:opacity-90 hover:shadow-lg"
-              style={{ backgroundColor: "#0e5430", color: "white" }}
+              style={{ backgroundColor: "#82281a", color: "white" }}
             >
               Contact Us
             </a>
@@ -85,7 +85,7 @@ export function Navbar() {
             className="md:hidden p-2 rounded-lg transition-colors duration-300"
             onClick={() => setIsOpen(!isOpen)}
             aria-label="Toggle menu"
-            style={{ color: scrolled ? "#0e5430" : "white" }}
+            style={{ color: scrolled ? "#82281a" : "white" }}
           >
             {isOpen ? <X size={24} /> : <Menu size={24} />}
           </button>
@@ -118,7 +118,7 @@ export function Navbar() {
             href="#contact"
             onClick={(e) => { e.preventDefault(); handleNavClick("#footer"); }}
             className="mt-2 px-5 py-3 rounded-full text-sm font-semibold text-white text-center"
-            style={{ backgroundColor: "#0e5430" }}
+            style={{ backgroundColor: "#82281a" }}
           >
             Contact Us
           </a>

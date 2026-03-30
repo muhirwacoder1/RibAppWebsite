@@ -15,21 +15,28 @@ const services = [
     slug: "home-based-care",
     description: "Our specialists bring rehabilitation directly to your home, ensuring safe, comfortable recovery in a familiar environment with professional oversight.",
     image: "/SERVISES/image-4.png",
-    accent: "#0e5430",
+    accent: "#82281a",
   },
   {
     title: "Caregiver Empowerment",
     slug: "caregiver-empowerment",
     description: "Structured training programs equip family members and professional caregivers with the skills needed to support rehabilitation confidently.",
     image: "/SERVISES/image-3.png",
-    accent: "#0e5430",
+    accent: "#82281a",
   },
   {
     title: "Online Consultation",
     slug: "online-consultation",
     description: "Instant access to licensed therapists and healthcare professionals through secure video calls, chat, and remote monitoring tools.",
     image: "/SERVISES/image-5.png",
-    accent: "#0e5430",
+    accent: "#82281a",
+  },
+  {
+    title: "Assistive Devices",
+    slug: "assistive-devices",
+    description: "Access high-quality, modern assistive devices like crutches, wheelchairs, and prosthetics to support independent living and rehabilitation.",
+    image: "/SERVISES/assistive-devices.png",
+    accent: "#FFAA00",
   },
 ];
 
@@ -52,7 +59,7 @@ function ServiceCard({
     <div
       className="relative rounded-3xl overflow-hidden cursor-pointer shrink-0 transition-all duration-500 group"
       style={{
-        width: active ? "340px" : "240px",
+        width: active ? "300px" : "205px",
         height: "420px",
         transitionDelay: `${index * 80}ms`,
         opacity: visible ? 1 : 0,
@@ -73,7 +80,7 @@ function ServiceCard({
         className="absolute inset-0 transition-all duration-500"
         style={{
           background: active
-            ? "linear-gradient(to top, rgba(14,84,48,0.88) 0%, rgba(14,84,48,0.3) 50%, rgba(0,0,0,0.15) 100%)"
+            ? "linear-gradient(to top, rgba(130,40,26,0.88) 0%, rgba(130,40,26,0.3) 50%, rgba(0,0,0,0.15) 100%)"
             : "linear-gradient(to top, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.5) 50%, rgba(0,0,0,0.25) 100%)",
         }}
       />
@@ -174,7 +181,7 @@ export function Services() {
       id="services"
       ref={ref}
       className="py-20 md:py-28 overflow-hidden"
-      style={{ backgroundColor: "#0e5430", fontFamily: "'Century Gothic', 'AppleGothic', 'Nunito', sans-serif" }}
+      style={{ backgroundColor: "#82281a", fontFamily: "'Century Gothic', 'AppleGothic', 'Nunito', sans-serif" }}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
@@ -186,7 +193,7 @@ export function Services() {
           <div>
             <span
               className="inline-block text-sm md:text-base font-bold uppercase tracking-widest px-4 py-2 rounded-full mb-4"
-              style={{ backgroundColor: "rgba(255,255,255,0.1)", color: "#FFAA00", border: "1px solid rgba(255,170,0,0.3)" }}
+              style={{ backgroundColor: "#b77c00", color: "white" }}
             >
               What We Offer
             </span>
@@ -216,7 +223,7 @@ export function Services() {
         {/* Cards row — scrollable on mobile */}
         <div
           ref={scrollRef}
-          className="flex md:justify-center gap-4 md:gap-8 overflow-x-auto pb-4 px-4 md:px-0"
+          className="flex xl:justify-center gap-4 overflow-x-auto pb-4 px-4 md:px-0"
           style={{ scrollbarWidth: "none", msOverflowStyle: "none" }}
           onMouseEnter={() => setIsPaused(true)}
           onMouseLeave={() => setIsPaused(false)}

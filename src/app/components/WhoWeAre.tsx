@@ -22,7 +22,7 @@ export function WhoWeAre() {
     <section
       ref={ref}
       className="py-20 md:py-28"
-      style={{ backgroundColor: "#e8f5ee", fontFamily: "'Century Gothic', 'AppleGothic', 'Nunito', sans-serif" }}
+      style={{ backgroundColor: "#fff5f5", fontFamily: "'Century Gothic', 'AppleGothic', 'Nunito', sans-serif" }}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
@@ -32,13 +32,13 @@ export function WhoWeAre() {
           >
             <span
               className="inline-block text-sm md:text-base font-bold uppercase tracking-widest px-4 py-2 rounded-full mb-4"
-              style={{ backgroundColor: "#0e5430", color: "#FFAA00" }}
+              style={{ backgroundColor: "#82281a", color: "#FFAA00" }}
             >
               Who We Are
             </span>
             <h2 className="mb-5" style={{ fontSize: "clamp(1.6rem, 3vw, 2.4rem)", fontWeight: 800, color: "#1a1a1a", lineHeight: 1.2 }}>
               Advancing Inclusive,{" "}
-              <span style={{ color: "#0e5430" }}>Home-Based Care</span>{" "}
+              <span style={{ color: "#82281a" }}>Home-Based Care</span>{" "}
               Across Africa
             </h2>
             <p className="mb-8" style={{ color: "#111", lineHeight: "1.8", fontSize: "1rem" }}>
@@ -57,7 +57,7 @@ export function WhoWeAre() {
                 <div
                   key={item.label}
                   className="flex items-center gap-3 p-3 rounded-xl"
-                  style={{ backgroundColor: "#0e5430" }}
+                  style={{ backgroundColor: "#82281a" }}
                 >
                   <img src={item.icon} alt={item.label} className="w-8 h-8 object-contain shrink-0" style={{ filter: "brightness(0) invert(1)" }} />
                   <span className="text-sm font-medium" style={{ color: "white" }}>{item.label}</span>
@@ -69,7 +69,7 @@ export function WhoWeAre() {
               href="#team"
               onClick={(e) => { e.preventDefault(); document.querySelector("#team")?.scrollIntoView({ behavior: "smooth" }); }}
               className="inline-flex items-center gap-2 px-6 py-3 rounded-full font-semibold text-sm text-white transition-all duration-200 hover:opacity-90 hover:shadow-lg group"
-              style={{ backgroundColor: "#0e5430" }}
+              style={{ backgroundColor: "#82281a" }}
             >
               Meet Our Team
               <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
@@ -97,7 +97,7 @@ export function WhoWeAre() {
             </div>
             <div
               className="absolute -bottom-6 -left-6 w-32 h-32 rounded-full -z-10"
-              style={{ backgroundColor: "#2d8653", opacity: 0.15 }}
+              style={{ backgroundColor: "#82281a", opacity: 0.15 }}
             />
           </div>
         </div>

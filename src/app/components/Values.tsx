@@ -57,7 +57,7 @@ export function Values() {
         >
           <span
             className="inline-block text-sm md:text-base font-bold uppercase tracking-widest px-4 py-2 rounded-full mb-4"
-            style={{ backgroundColor: "#e8f5ee", color: "#FFAA00" }}
+            style={{ backgroundColor: "#82281a", color: "white" }}
           >
             Our Foundation
           </span>
@@ -91,7 +91,7 @@ export function Values() {
                 />
                 <div
                   className="absolute inset-0"
-                  style={{ background: "linear-gradient(to bottom, transparent 40%, rgba(14,84,48,0.85))" }}
+                  style={{ background: "linear-gradient(to bottom, transparent 40%, rgba(130,40,26,0.85))" }}
                 />
                 <div className="absolute bottom-4 left-4 flex items-center gap-2">
                   <img src={value.icon} alt={`${value.name} icon`} className="w-8 h-8 object-contain brightness-0 invert" />
