@@ -48,8 +48,8 @@ export function Hero() {
             }`}
           style={{ fontSize: "clamp(1.75rem, 4.5vw, 3rem)", lineHeight: "1.15", fontWeight: 800 }}
         >
-          Transforming Home Rehabilitation Through{" "}
-          <span style={{ color: "#FFAA00" }}>Digital Innovation</span> in Rwanda
+          Transforming home-based rehabilitation for persons with disabilities, through{" "}
+          <span style={{ color: "#FFAA00" }}>digital innovation</span> in Africa
         </h1>
 
         <p
@@ -57,9 +57,7 @@ export function Hero() {
             }`}
           style={{ fontSize: "clamp(0.85rem, 1.5vw, 1.05rem)", lineHeight: "1.75", maxWidth: "680px" }}
         >
-          LIVU Care empowers people with disabilities to live with dignity and independence
-          by bringing affordable, accessible rehabilitation into the heart of their homes supporting
-          not just individuals, but the families and communities around them.
+          LIVU Care is a digital rehabilitation organization empowering persons with disabilities, caregivers, and communities through accessible, affordable, and home-based rehabilitation solutions that promote dignity, independence, and full participation in everyday life.
         </p>
 
         <div

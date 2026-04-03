@@ -6,19 +6,19 @@ const teamData = [
   {
     name: "Uwase Flora",
     role: "Chief Executive Officer",
-    image: "/team/Screenshot 2026-03-29 111107.png",
+    image: "/team/FLORA.jpeg",
     linkedin: "https://www.linkedin.com/in/uwase-flora-006949281/",
   },
   {
     name: "Shemsa Patience",
     role: "Chief Operations Officer",
-    image: "https://images.unsplash.com/photo-1772547397971-22935ae9e140?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600",
+    image: "/team/SHEMSA.jpeg",
     linkedin: "#",
   },
   {
     name: "Twizerimana Fannis",
     role: "Senior Consultant Physiotherapist",
-    image: "https://images.unsplash.com/photo-1743896158768-ffbda6f2e9d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600",
+    image: "/team/FIDELIS.jpeg",
     linkedin: "#",
   },
   {
@@ -30,13 +30,13 @@ const teamData = [
   {
     name: "Muhirwa Alex",
     role: "Software Developer",
-    image: "https://images.unsplash.com/photo-1689857538296-b6e1a392a91d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600",
+    image: "/team/alex.jpeg",
     linkedin: "#",
   },
   {
     name: "Celia Fisher",
     role: "Advisor",
-    image: "https://images.unsplash.com/photo-1710778044102-56a3a6b69a1b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600",
+    image: "/team/CECILIA.jpg",
     linkedin: "#",
   },
   {
@@ -144,17 +144,6 @@ export default function OurTeam() {
                     <h4 className="font-extrabold text-lg leading-tight" style={{ color: "#1a1a1a" }}>
                       {member.name}
                     </h4>
-                    {member.linkedin !== "#" && (
-                      <a 
-                        href={member.linkedin}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="w-8 h-8 rounded-full flex items-center justify-center transition-all duration-300 hover:scale-110 active:scale-95"
-                        style={{ backgroundColor: "#0077b5" }}
-                      >
-                        <Linkedin size={14} className="text-white" />
-                      </a>
-                    )}
                   </div>
                   <p className="font-semibold text-xs uppercase tracking-widest" style={{ color: "#b77c00" }}>
                     {member.role}

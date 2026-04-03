@@ -6,21 +6,21 @@ const team = [
   {
     name: "Uwase Flora",
     role: "Chief Executive Officer",
-    image: "/team/Screenshot 2026-03-29 111107.png",
+    image: "/team/FLORA.jpeg",
     bg: "#fbeaea",
     linkedin: "https://www.linkedin.com/in/uwase-flora-006949281/",
   },
   {
     name: "Shemsa Patience",
     role: "Chief Operations Officer",
-    image: "https://images.unsplash.com/photo-1772547397971-22935ae9e140?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600",
+    image: "/team/SHEMSA.jpeg",
     bg: "#fff5f5",
     linkedin: "#",
   },
   {
     name: "Twizerimana Fannis",
     role: "Senior Consultant Physiotherapist",
-    image: "https://images.unsplash.com/photo-1743896158768-ffbda6f2e9d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600",
+    image: "/team/FIDELIS.jpeg",
     bg: "#fce4e4",
     linkedin: "#",
   },
@@ -34,14 +34,14 @@ const team = [
   {
     name: "Muhirwa Alex",
     role: "Software Developer",
-    image: "https://images.unsplash.com/photo-1689857538296-b6e1a392a91d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600",
+    image: "/team/alex.jpeg",
     bg: "#fdf1f1",
     linkedin: "#",
   },
   {
     name: "Celia Fisher",
     role: "Advisor",
-    image: "https://images.unsplash.com/photo-1710778044102-56a3a6b69a1b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600",
+    image: "/team/CECILIA.jpg",
     bg: "#e8e0f5",
     linkedin: "#",
   },
@@ -182,18 +182,6 @@ export function Team() {
                   <p className="text-white/80 font-medium" style={{ fontSize: "0.7rem", lineHeight: "1.3", maxWidth: "160px" }}>
                     {member.role}
                   </p>
-                  {/* LinkedIn */}
-                  <a
-                    href={member.linkedin}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={`${member.name} on LinkedIn`}
-                    className="mt-4 w-8 h-8 rounded-full flex items-center justify-center transition-all duration-300 hover:scale-110 active:scale-95"
-                    style={{ backgroundColor: "rgba(255,255,255,0.25)", backdropFilter: "blur(4px)" }}
-                    onClick={(e) => e.stopPropagation()}
-                  >
-                    <img src="/icons8-linkedin-48.png" alt="LinkedIn" className="w-5 h-5 object-contain" />
-                  </a>
                 </div>
               </div>
             );

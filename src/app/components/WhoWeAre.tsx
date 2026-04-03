@@ -58,6 +58,21 @@ export function WhoWeAre() {
                   </p>
                 </div>
               </div>
+              {/* Vision Card */}
+              <div
+                className="flex items-start gap-4 p-5 rounded-2xl shadow-sm transition-all hover:-translate-y-1 hover:shadow-md"
+                style={{ backgroundColor: "#b77c00" }}
+              >
+                <div className="w-12 h-12 rounded-full flex items-center justify-center shrink-0" style={{ backgroundColor: "rgba(255,255,255,0.15)" }}>
+                  <img src="/vision.png" alt="Vision" className="w-6 h-6 object-contain" style={{ filter: "brightness(0) invert(1)" }} />
+                </div>
+                <div>
+                  <h3 className="text-lg font-bold mb-1.5" style={{ color: "white" }}>Our Vision</h3>
+                  <p className="text-sm md:text-[0.95rem] leading-[1.6]" style={{ color: "rgba(255,255,255,0.95)" }}>
+                    A future where every person in need of rehabilitation can access continuous, affordable, and community-based support and live, learn, work, and belong with dignity.
+                  </p>
+                </div>
+              </div>
             </div>
 
             <Link
@@ -76,9 +91,9 @@ export function WhoWeAre() {
           >
             <div className="relative rounded-2xl overflow-hidden shadow-2xl mb-8">
               <img
-                src="https://images.unsplash.com/photo-1553777907-f5dbbbb44d7c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=800"
+                src="/alex (1).png"
                 alt="LIVU Care team and community"
-                className="w-full h-[460px] object-cover"
+                className="w-full h-auto object-cover rounded-2xl"
               />
               {/* Floating stat */}
               <div
@@ -90,21 +105,7 @@ export function WhoWeAre() {
               </div>
             </div>
 
-            {/* Vision Card (Moved here) */}
-            <div
-              className="flex items-start gap-4 p-5 rounded-2xl shadow-sm transition-all hover:-translate-y-1 hover:shadow-md"
-              style={{ backgroundColor: "#b77c00" }}
-            >
-              <div className="w-12 h-12 rounded-full flex items-center justify-center shrink-0" style={{ backgroundColor: "rgba(255,255,255,0.15)" }}>
-                <img src="/vision.png" alt="Vision" className="w-6 h-6 object-contain" style={{ filter: "brightness(0) invert(1)" }} />
-              </div>
-              <div>
-                <h3 className="text-lg font-bold mb-1.5" style={{ color: "white" }}>Our Vision</h3>
-                <p className="text-sm md:text-[0.95rem] leading-[1.6]" style={{ color: "rgba(255,255,255,0.95)" }}>
-                  A future where every person in need of rehabilitation can access continuous, affordable, and community-based support and live, learn, work, and belong with dignity.
-                </p>
-              </div>
-            </div>
+            {/* Vision card moved to left column */}
 
             <div
               className="absolute -bottom-6 -left-6 w-32 h-32 rounded-full -z-10"
