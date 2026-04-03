@@ -7,21 +7,21 @@ const testimonials = [
       "LIVU Care changed my son's life. We no longer have to travel hours for physiotherapy. The sessions are easy to follow and the therapists are so supportive. I feel equipped with real skills and knowledge I can use every day.",
     name: "Marie K.",
     role: "Parent, Kigali",
-    image: "https://images.unsplash.com/photo-1648557649474-3fa0d0c63bd5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600",
+    image: "/tetimonials.jpeg",
   },
   {
     quote:
       "As a caregiver, the training gave me the confidence to support my patient at home. I feel equipped with real skills and knowledge I can use every day. Consequat non fringilla risus convallis.",
     name: "Jean-Pierre N.",
     role: "Caregiver, Huye",
-    image: "https://images.unsplash.com/photo-1550051414-003c9007794c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600",
+    image: "/tetimonials.jpeg",
   },
   {
     quote:
       "The online consultation feature is a game changer for rural communities. Patients who would never access a clinic can now get world-class advice from certified professionals.",
     name: "Dr. Aisha M.",
     role: "Partner Clinician",
-    image: "https://images.unsplash.com/photo-1565134367397-3d1f7af5f4ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600",
+    image: "/tetimonials.jpeg",
   },
 ];
 

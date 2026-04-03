@@ -124,11 +124,11 @@ export function Uniqueness() {
             </ul>
 
             <Link
-              to="/services"
+              to="/how-it-works"
               className="inline-flex items-center gap-2 px-8 py-4 rounded-full font-bold text-sm transition-all duration-300 hover:scale-105 shadow-xl"
               style={{ backgroundColor: "#FFAA00", color: "#82281a" }}
             >
-              Explore Our Services
+              How It Works
             </Link>
           </div>
         </div>

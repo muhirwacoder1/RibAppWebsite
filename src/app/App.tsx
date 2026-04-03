@@ -18,6 +18,9 @@ import ServiceDetail from "./pages/ServiceDetail";
 import AboutUs from "./pages/AboutUs";
 import OurTeam from "./pages/OurTeam";
 import OurServices from "./pages/OurServices";
+import OurBlogs from "./pages/OurBlogs";
+import OurValues from "./pages/OurValues";
+import HowItWorks from "./pages/HowItWorks";
 
 export default function App() {
   const location = useLocation();
@@ -60,7 +63,10 @@ export default function App() {
             }
           />
           <Route path="/blog/:slug" element={<BlogPost />} />
+          <Route path="/blogs" element={<OurBlogs />} />
           <Route path="/services" element={<OurServices />} />
+          <Route path="/values" element={<OurValues />} />
+          <Route path="/how-it-works" element={<HowItWorks />} />
           <Route path="/about" element={<AboutUs />} />
           <Route path="/team" element={<OurTeam />} />
         </Routes>

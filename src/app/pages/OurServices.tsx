@@ -10,42 +10,42 @@ const serviceList = [
   {
     title: "Home-Based Rehabilitation Support",
     description: "We provide guided home-based rehabilitation programs that help persons with disabilities continue rehabilitation safely and consistently beyond the hospital. Our approach focuses on function, mobility, posture, independence, and participation in daily life, making rehabilitation more practical within the home and community environment.",
-    icon: <Home size={28} className="text-[#82281a]" />
+    icon: <Home size={32} />
   },
   {
     title: "Caregiver Training and Education",
     description: "We equip caregivers with the knowledge and skills they need to support rehabilitation confidently at home. This includes practical guidance on positioning, feeding, handling, safety, daily routines, and rehabilitation activities, helping caregivers provide better support while reducing stress and uncertainty.",
-    icon: <GraduationCap size={28} className="text-[#82281a]" />
+    icon: <GraduationCap size={32} />
   },
   {
     title: "Professional Caregiving Services",
     description: "LIVU Care trains caregivers and connects families to trained caregiving support when additional help is needed. This service is designed for families who require more structured, hands-on assistance to ensure consistent rehabilitation and quality daily care.",
-    icon: <Users size={28} className="text-[#82281a]" />
+    icon: <Users size={32} />
   },
   {
     title: "AI-Personalized Rehabilitation Guidance",
     description: "Our platform uses artificial intelligence to personalize rehabilitation guidance based on each user’s condition, progress, and functional needs. This helps make care more responsive and adaptive, while keeping physiotherapists and rehabilitation professionals in clinical control of the rehabilitation journey.",
-    icon: <Brain size={28} className="text-[#82281a]" />
+    icon: <Brain size={32} />
   },
   {
     title: "AI Chat Support and Digital Guidance",
     description: "LIVU Care includes interactive digital support that helps caregivers and families access guidance, answers, and rehabilitation information more easily. This helps users navigate care with greater confidence and timely support.",
-    icon: <MessageCircle size={28} className="text-[#82281a]" />
+    icon: <MessageCircle size={32} />
   },
   {
     title: "Teleconsultation and Follow-Up",
     description: "Families can connect with rehabilitation professionals remotely for follow-up, guidance, and early intervention when concerns arise. This strengthens continuity of care and reduces the need to depend only on in-person hospital visits.",
-    icon: <Video size={28} className="text-[#82281a]" />
+    icon: <Video size={32} />
   },
   {
     title: "Assistive Device Support",
     description: "We provide guidance on affordable, locally appropriate assistive devices that can improve mobility, independence, positioning, and participation. LIVU Care also supports families in understanding what devices may be needed and how they can be used effectively.",
-    icon: <Accessibility size={28} className="text-[#82281a]" />
+    icon: <Accessibility size={32} />
   },
   {
     title: "Empowerment and Capacity Building Programs",
     description: "Beyond rehabilitation, we are committed to empowering persons with disabilities and caregivers through learning, confidence-building, and practical support that strengthens independence, dignity, and resilience.",
-    icon: <BarChart size={28} className="text-[#82281a]" />
+    icon: <BarChart size={32} />
   },
   {
     title: "Peer Support and Community Engagement",
@@ -69,7 +69,7 @@ export default function OurServices() {
       className={`transition-all duration-700 ${fadeIn ? "opacity-100" : "opacity-0"}`}
     >
       {/* ═══════════════ HERO ═══════════════ */}
-      <section className="relative overflow-hidden pt-24 pb-12 md:pt-32 md:pb-16" style={{ backgroundColor: "#82281a" }}>
+      <section className="relative overflow-hidden py-24 md:py-32 flex items-center" style={{ backgroundColor: "#82281a" }}>
         {/* Background blobs */}
         <div 
           className="absolute top-[-100px] left-[-100px] w-[500px] h-[500px] rounded-full opacity-10 blur-[80px]" 
@@ -78,14 +78,6 @@ export default function OurServices() {
         
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-wrap items-center gap-6 mb-8 mt-4">
-            <Link
-              to="/"
-              className="inline-flex items-center gap-2 text-white/80 hover:text-[#FFAA00] transition-colors w-fit"
-            >
-              <img src="/previous.png" alt="Back" className="w-5 h-5 object-contain" />
-              <span className="font-bold text-sm tracking-wide">Back to Home</span>
-            </Link>
-
             <span
               className="inline-block px-5 py-2 rounded-full text-sm font-extrabold uppercase tracking-widest shadow-md"
               style={{ backgroundColor: "#b77c00", color: "white" }}
@@ -95,8 +87,8 @@ export default function OurServices() {
           </div>
 
           <h1
-            className="text-white font-extrabold leading-[1.1] mb-6"
-            style={{ fontSize: "clamp(2rem, 5vw, 3.5rem)", maxWidth: "1000px" }}
+            className="font-extrabold leading-[1.1] mb-6"
+            style={{ fontSize: "clamp(2rem, 5vw, 3.5rem)", maxWidth: "1000px", color: "#FFAA00" }}
           >
             Integrated Rehabilitation and Caregiver Support Services
           </h1>
@@ -119,32 +111,38 @@ export default function OurServices() {
             </p>
           </div>
 
-          {/* ═══════════════ SERVICES GRID ═══════════════ */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-10">
+          {/* ═══════════════ SERVICES LIST (HORIZONTAL) ═══════════════ */}
+          <div className="flex flex-col gap-6 md:gap-8">
             {serviceList.map((service, i) => (
               <div 
                 key={i}
-                className="group relative bg-white p-8 rounded-[35px] shadow-lg transition-all duration-500 hover:-translate-y-2 hover:shadow-2xl border border-gray-50 flex flex-col items-start"
-                style={{ transitionDelay: `${i * 50}ms` }}
+                className="group relative p-6 md:p-8 rounded-[40px] shadow-lg transition-all duration-500 hover:-translate-y-1 hover:shadow-2xl border border-white/5 flex flex-col sm:flex-row items-center sm:items-start gap-6 md:gap-10 overflow-hidden"
+                style={{ backgroundColor: "#82281a", transitionDelay: `${i * 50}ms` }}
               >
+                {/* Background decorative blob */}
+                <div className="absolute -bottom-10 -right-10 w-40 h-40 bg-white/5 rounded-full blur-3xl group-hover:scale-150 transition-transform duration-700" />
+
                 <div 
-                  className="w-14 h-14 rounded-2xl flex items-center justify-center mb-8 transition-transform duration-500 group-hover:scale-110 group-hover:rotate-3 shadow-md border border-red-50"
-                  style={{ backgroundColor: "#fff5f5" }}
+                  className="w-16 h-16 md:w-20 md:h-20 rounded-3xl flex items-center justify-center shrink-0 transition-transform duration-500 group-hover:scale-110 shadow-md border"
+                  style={{ backgroundColor: "rgba(255,170,0,0.15)", borderColor: "rgba(255,170,0,0.3)" }}
                 >
-                  {service.icon}
+                  <div style={{ color: "#FFAA00" }}>
+                    {service.icon}
+                  </div>
                 </div>
                 
-                <h3 className="text-xl font-extrabold mb-4 leading-tight group-hover:text-[#82281a] transition-colors">
-                  {service.title}
-                </h3>
-                
-                <p className="text-gray-600 font-medium leading-[1.7] text-sm md:text-base">
-                  {service.description}
-                </p>
-                
-                {/* Accent shape */}
+                <div className="flex-1 text-center sm:text-left relative z-10">
+                  <h3 className="text-xl md:text-2xl font-extrabold mb-3 leading-tight" style={{ color: "#FFAA00" }}>
+                    {service.title}
+                  </h3>
+                  <p className="font-medium leading-[1.7] text-sm md:text-base max-w-4xl" style={{ color: "rgba(255,255,255,0.85)" }}>
+                    {service.description}
+                  </p>
+                </div>
+
+                {/* Accent line on the left */}
                 <div 
-                  className="absolute bottom-6 right-8 w-2 h-2 rounded-full opacity-0 group-hover:opacity-100 transition-all duration-500"
+                  className="absolute left-0 top-1/2 -translate-y-1/2 w-1.5 h-1/2 rounded-r-full transition-all duration-300 opacity-0 group-hover:opacity-100"
                   style={{ backgroundColor: "#FFAA00" }}
                 />
               </div>

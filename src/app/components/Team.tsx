@@ -1,4 +1,5 @@
 import { useRef, useEffect, useState } from "react";
+import { ChevronLeft, ChevronRight } from "lucide-react";
 
 
 const team = [
@@ -55,8 +56,8 @@ const team = [
 
 export function Team() {
   const ref = useRef<HTMLDivElement>(null);
+  const scrollRef = useRef<HTMLDivElement>(null);
   const [visible, setVisible] = useState(false);
-  const [activeIndex, setActiveIndex] = useState(0);
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -66,6 +67,13 @@ export function Team() {
     if (ref.current) observer.observe(ref.current);
     return () => observer.disconnect();
   }, []);
+
+  const scroll = (direction: "left" | "right") => {
+    if (scrollRef.current) {
+      const scrollAmount = 240; // card width + gap approx
+      scrollRef.current.scrollBy({ left: direction === "left" ? -scrollAmount : scrollAmount, behavior: "smooth" });
+    }
+  };
 
   return (
     <section
@@ -77,46 +85,65 @@ export function Team() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div
-          className={`text-center mb-14 transition-all duration-700 ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"}`}
+          className={`flex flex-col md:flex-row md:items-end justify-between mb-14 transition-all duration-700 gap-4 ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"}`}
         >
-          <span
-            className="inline-block text-sm md:text-base font-bold uppercase tracking-widest px-4 py-2 rounded-full mb-4"
-            style={{ backgroundColor: "#82281a", color: "white" }}
-          >
-            The People Behind LIVU Care
-          </span>
-          <h2 style={{ fontSize: "clamp(1.8rem, 3.5vw, 2.6rem)", fontWeight: 800, color: "white" }}>
-            Meet Our Team
-          </h2>
-          <p className="mt-3 mx-auto" style={{ color: "rgba(255,255,255,0.9)", maxWidth: "520px", lineHeight: "1.7" }}>
-            A passionate team of healthcare professionals, technologists, and community advocates united by a shared mission.
-          </p>
+          <div className="text-left">
+            <span
+              className="inline-block text-sm md:text-base font-bold uppercase tracking-widest px-4 py-2 rounded-full mb-4"
+              style={{ backgroundColor: "#82281a", color: "white" }}
+            >
+              The People Behind LIVU Care
+            </span>
+            <h2 style={{ fontSize: "clamp(1.8rem, 3.5vw, 2.6rem)", fontWeight: 800, color: "white" }}>
+              Meet Our Team
+            </h2>
+            <p className="mt-3" style={{ color: "rgba(255,255,255,0.9)", maxWidth: "520px", lineHeight: "1.7" }}>
+              A passionate team of healthcare professionals, technologists, and community advocates united by a shared mission.
+            </p>
+          </div>
+
+          {/* Navigation Buttons */}
+          <div className="flex items-center gap-4 shrink-0">
+            <button
+              onClick={() => scroll("left")}
+              className="w-12 h-12 rounded-full flex items-center justify-center transition-all duration-300 hover:scale-105"
+              style={{ border: "2px solid #82281a", backgroundColor: "white", color: "#82281a" }}
+              aria-label="Scroll left"
+            >
+              <ChevronLeft size={24} />
+            </button>
+            <button
+              onClick={() => scroll("right")}
+              className="w-12 h-12 rounded-full flex items-center justify-center transition-all duration-300 hover:scale-105"
+              style={{ backgroundColor: "#82281a", color: "white" }}
+              aria-label="Scroll right"
+            >
+              <ChevronRight size={24} />
+            </button>
+          </div>
         </div>
 
         {/* Cards Row */}
         <div
-          className={`flex items-end justify-center gap-3 flex-wrap sm:flex-nowrap overflow-x-auto pb-2 transition-all duration-700 delay-200 ${
+          ref={scrollRef}
+          className={`flex items-end justify-start gap-4 flex-nowrap overflow-x-auto pb-4 pt-2 transition-all duration-700 delay-200 ${
             visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
           }`}
-          style={{ scrollbarWidth: "none" }}
+          style={{ scrollbarWidth: "none", msOverflowStyle: "none" }}
         >
           {team.map((member, i) => {
-            const isActive = activeIndex === i;
             return (
               <div
                 key={member.name}
-                onMouseEnter={() => setActiveIndex(i)}
-                className="relative shrink-0 cursor-pointer"
+                className="relative shrink-0"
                 style={{
-                  width: isActive ? "220px" : "80px",
-                  height: isActive ? "360px" : "260px",
-                  borderRadius: "9999px",
+                  width: "220px",
+                  height: "360px",
+                  borderRadius: "24px",
                   overflow: "hidden",
                   transition: "all 0.6s cubic-bezier(0.23, 1, 0.32, 1)",
                   backgroundColor: member.bg,
-                  boxShadow: isActive
-                    ? "0 25px 60px rgba(130,40,26,0.3)"
-                    : "0 4px 20px rgba(0,0,0,0.06)",
+                  boxShadow: "0 4px 20px rgba(0,0,0,0.06)",
                   transitionDelay: `${i * 30}ms`,
                 }}
               >
@@ -126,29 +153,27 @@ export function Team() {
                   alt={member.name}
                   className="absolute bottom-0 left-0 w-full object-cover object-top"
                   style={{
-                    height: isActive ? "100%" : "100%",
+                    height: "100%",
                     transition: "all 0.5s cubic-bezier(0.4,0,0.2,1)",
                     objectPosition: "top center",
                   }}
                 />
 
-                {/* Gradient overlay — only on active */}
+                {/* Gradient overlay */}
                 <div
                   className="absolute inset-0 transition-all duration-500"
                   style={{
-                    background: isActive
-                      ? "linear-gradient(to top, rgba(130,40,26,0.85) 0%, rgba(130,40,26,0.2) 45%, transparent 75%)"
-                      : "linear-gradient(to top, rgba(0,0,0,0.15) 0%, transparent 50%)",
+                    background: "linear-gradient(to top, rgba(130,40,26,0.85) 0%, rgba(130,40,26,0.2) 45%, transparent 75%)",
                   }}
                 />
 
-                {/* Name + Role — shown when active */}
+                {/* Name + Role */}
                 <div
                   className="absolute bottom-0 left-0 right-0 px-5 pb-8 pt-10 flex flex-col items-center text-center transition-all duration-500"
                   style={{
-                    opacity: isActive ? 1 : 0,
-                    visibility: isActive ? "visible" : "hidden",
-                    transform: isActive ? "translateY(0)" : "translateY(20px)",
+                    opacity: 1,
+                    visibility: "visible",
+                    transform: "translateY(0)",
                   }}
                 >
                   <p className="text-white font-bold leading-tight mb-1" style={{ fontSize: "1.05rem" }}>

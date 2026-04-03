@@ -1,4 +1,5 @@
 import { useRef, useEffect, useState } from "react";
+import { Link } from "react-router";
 import lifeIcon from "../../assets/life.png";
 import inclusionIcon from "../../assets/inclusion.png";
 import vitalityIcon from "../../assets/vatality.png";
@@ -106,6 +107,21 @@ export function Values() {
               </div>
             </div>
           ))}
+        </div>
+
+        {/* 'More Values' Button */}
+        <div 
+          className={`mt-14 text-center transition-all duration-700 delay-300 ${
+            visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
+          }`}
+        >
+          <Link
+            to="/values"
+            className="inline-flex items-center gap-2 px-8 py-3.5 rounded-full font-bold text-sm transition-all duration-300 hover:scale-105 shadow-md"
+            style={{ backgroundColor: "transparent", color: "#82281a", border: "2px solid #82281a" }}
+          >
+            More Values
+          </Link>
         </div>
       </div>
     </section>

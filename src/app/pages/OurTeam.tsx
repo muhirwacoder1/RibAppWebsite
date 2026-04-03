@@ -62,7 +62,7 @@ export default function OurTeam() {
       className={`transition-all duration-700 pb-20 md:pb-32 ${fadeIn ? "opacity-100" : "opacity-0"}`}
     >
       {/* ═══════════════ HERO ═══════════════ */}
-      <section className="relative overflow-hidden pt-24 pb-12 md:pt-32 md:pb-16" style={{ backgroundColor: "#82281a" }}>
+      <section className="relative overflow-hidden py-24 md:py-32" style={{ backgroundColor: "#82281a" }}>
         {/* Background elements */}
         <div
           className="absolute top-[-100px] right-[-100px] w-[600px] h-[600px] rounded-full opacity-10 blur-[100px]"
@@ -75,14 +75,6 @@ export default function OurTeam() {
 
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-wrap items-center gap-6 mb-8 mt-4">
-            <Link
-              to="/"
-              className="inline-flex items-center gap-2 text-white/80 hover:text-[#FFAA00] transition-colors w-fit"
-            >
-              <img src="/previous.png" alt="Back" className="w-5 h-5 object-contain" />
-              <span className="font-bold text-sm tracking-wide">Back to Home</span>
-            </Link>
-
             <span
               className="inline-block px-5 py-2 rounded-full text-sm font-extrabold uppercase tracking-widest shadow-md"
               style={{ backgroundColor: "#b77c00", color: "white" }}

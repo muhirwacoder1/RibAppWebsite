@@ -55,7 +55,7 @@ export function Blogs() {
             </h2>
           </div>
           <Link
-            to="/blog"
+            to="/blogs"
             className="flex items-center gap-2 text-sm font-semibold group transition-colors hover:text-[#FFAA00]"
             style={{ color: "white" }}
           >

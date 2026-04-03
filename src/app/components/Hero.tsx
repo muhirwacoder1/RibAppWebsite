@@ -75,12 +75,12 @@ export function Hero() {
             Get Started
           </a>
           <a
-            href="#about"
-            onClick={(e) => { e.preventDefault(); document.querySelector("#about")?.scrollIntoView({ behavior: "smooth" }); }}
+            href="#partners"
+            onClick={(e) => { e.preventDefault(); document.querySelector("#partners")?.scrollIntoView({ behavior: "smooth" }); }}
             className="px-8 py-3.5 rounded-full font-semibold text-base text-white transition-all duration-200 hover:bg-white/10"
             style={{ border: "2px solid rgba(255,255,255,0.6)" }}
           >
-            Learn More
+            Partner With Us
           </a>
         </div>
 
