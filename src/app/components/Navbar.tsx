@@ -1,17 +1,20 @@
 import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
+import { useLocation, useNavigate } from "react-router";
 
 const navLinks = [
-  { label: "Home", href: "#home" },
-  { label: "Services", href: "#services" },
-  { label: "About", href: "#about" },
-  { label: "Blogs", href: "#blogs" },
-  { label: "Team", href: "#team" },
+  { label: "Home", href: "/#home" },
+  { label: "Services", href: "/services" },
+  { label: "About", href: "/about" },
+  { label: "Blogs", href: "/#blogs" },
+  { label: "Team", href: "/team" },
 ];
 
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const location = useLocation();
+  const navigate = useNavigate();
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 20);
@@ -21,8 +24,23 @@ export function Navbar() {
 
   const handleNavClick = (href: string) => {
     setIsOpen(false);
-    const el = document.querySelector(href);
-    if (el) el.scrollIntoView({ behavior: "smooth" });
+    
+    // Check if it's a page and not a hash
+    if (href.startsWith('/') && !href.includes('#')) {
+      navigate(href);
+      return;
+    }
+    
+    // It's a hash, like /#home or just #home
+    const hash = href.split('#')[1];
+    if (!hash) return;
+    
+    if (location.pathname !== '/') {
+      navigate('/#' + hash);
+    } else {
+      const el = document.getElementById(hash);
+      if (el) el.scrollIntoView({ behavior: "smooth" });
+    }
   };
 
   return (

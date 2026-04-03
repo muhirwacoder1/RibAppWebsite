@@ -11,11 +11,29 @@ import { Blogs } from "./components/Blogs";
 import { FAQ } from "./components/FAQ";
 import { Footer } from "./components/Footer";
 
-import { Routes, Route } from "react-router";
+import { Routes, Route, useLocation } from "react-router";
+import { useEffect } from "react";
 import BlogPost from "./pages/BlogPost";
 import ServiceDetail from "./pages/ServiceDetail";
+import AboutUs from "./pages/AboutUs";
+import OurTeam from "./pages/OurTeam";
+import OurServices from "./pages/OurServices";
 
 export default function App() {
+  const location = useLocation();
+
+  useEffect(() => {
+    if (location.hash) {
+      const id = location.hash.replace("#", "");
+      setTimeout(() => {
+        const element = document.getElementById(id);
+        if (element) {
+          element.scrollIntoView({ behavior: "smooth" });
+        }
+      }, 100);
+    }
+  }, [location]);
+
   return (
     <div
       className="min-h-screen"
@@ -42,7 +60,9 @@ export default function App() {
             }
           />
           <Route path="/blog/:slug" element={<BlogPost />} />
-          <Route path="/services/:slug" element={<ServiceDetail />} />
+          <Route path="/services" element={<OurServices />} />
+          <Route path="/about" element={<AboutUs />} />
+          <Route path="/team" element={<OurTeam />} />
         </Routes>
       </main>
       <Footer />

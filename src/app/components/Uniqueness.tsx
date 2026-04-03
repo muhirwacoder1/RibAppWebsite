@@ -1,4 +1,5 @@
 import { useRef, useEffect, useState } from "react";
+import { Link } from "react-router";
 import { CheckCircle2 } from "lucide-react";
 
 const points = [
@@ -103,16 +104,14 @@ export function Uniqueness() {
               className="inline-block text-sm md:text-base font-bold uppercase tracking-widest px-4 py-2 rounded-full mb-4"
               style={{ backgroundColor: "#b77c00", color: "white" }}
             >
-              What Makes Us Different
+              Our Uniqueness
             </span>
             <h2 className="mb-5" style={{ fontSize: "clamp(1.6rem, 3vw, 2.4rem)", fontWeight: 800, color: "white", lineHeight: 1.2 }}>
               Breaking Barriers in{" "}
               <span style={{ color: "#FFAA00" }}>Home Rehabilitation</span>
             </h2>
             <p className="mb-8" style={{ color: "rgba(255,255,255,0.8)", lineHeight: "1.8", fontSize: "1rem" }}>
-              Many families in Rwanda struggle with distance, cost, and limited rehab access.
-              LIVU Care brings care home with digital guidance, caregiver training, and
-              professional support — making rehabilitation accessible to everyone, everywhere.
+              Too many families in Rwanda are forced to rely on long hospital stays, expensive travel, and limited specialist access to receive rehabilitation. LIVU Care changes that by bringing rehabilitation support into homes and communities through digital guidance, caregiver education, community support, and professional follow-up.
             </p>
 
             <ul className="space-y-3 mb-8">
@@ -124,14 +123,13 @@ export function Uniqueness() {
               ))}
             </ul>
 
-            <a
-              href="#services"
-              onClick={(e) => { e.preventDefault(); document.querySelector("#services")?.scrollIntoView({ behavior: "smooth" }); }}
+            <Link
+              to="/services"
               className="inline-flex items-center gap-2 px-8 py-4 rounded-full font-bold text-sm transition-all duration-300 hover:scale-105 shadow-xl"
               style={{ backgroundColor: "#FFAA00", color: "#82281a" }}
             >
               Explore Our Services
-            </a>
+            </Link>
           </div>
         </div>
       </div>
