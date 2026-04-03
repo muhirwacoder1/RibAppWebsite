@@ -8,19 +8,19 @@ import upliftIcon from "../../assets/uplift.png";
 const values = [
   {
     name: "Life",
-    description: "Supporting dignity, wellbeing, and fuller lives through accessible rehabilitation care for all.",
+    description: "Supporting dignity, wellbeing, and fuller lives through accessible rehabilitation.",
     icon: lifeIcon,
-    image: "/valiues/life.png",
+    image: "/Screenshot 2026-04-03 210339.png",
   },
   {
     name: "Inclusion",
-    description: "Expanding equal access, participation, and belonging in homes and communities across Rwanda.",
+    description: "Expanding equal access, participation, and belonging in homes and communities.",
     icon: inclusionIcon,
     image: "/valiues/inclusivity.png",
   },
   {
     name: "Vitality",
-    description: "Building strength, function, resilience, and the ability to thrive through evidence-based rehabilitation.",
+    description: "Building strength, function, resilience, and the ability to thrive.",
     icon: vitalityIcon,
     image: "/valiues/vatality.png",
   },
@@ -28,7 +28,7 @@ const values = [
     name: "Uplift",
     description: "Empowering persons with disabilities and caregivers through capacity building and meaningful job opportunities.",
     icon: upliftIcon,
-    image: "/valiues/uplift.png",
+    image: "/ef6dd0ac-0c7f-4ca9-8e8b-bf8180249d6c.png",
   },
 ];
 

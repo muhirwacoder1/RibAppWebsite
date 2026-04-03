@@ -6,36 +6,36 @@ const services = [
   {
     title: "Digital Rehabilitation",
     slug: "digital-rehabilitation",
-    description: "Access certified physiotherapy programs via our mobile app — guided exercises, progress tracking, and video consultations from any location in Rwanda.",
+    description: "Access certified physiotherapy programs via our mobile app guided exercises, progress tracking, and video consultations from any location in Rwanda.",
     image: "/SERVISES/image-6.png",
     accent: "#c9a84c",
   },
   {
     title: "Home-Based Care",
     slug: "home-based-care",
-    description: "Our specialists bring rehabilitation directly to your home, ensuring safe, comfortable recovery in a familiar environment with professional oversight.",
+    description: "Our team bring rehabilitation directly to your home, ensuring safe, comfortable recovery in a familiar place.",
     image: "/SERVISES/image-4.png",
     accent: "#82281a",
   },
   {
     title: "Caregiver Empowerment",
     slug: "caregiver-empowerment",
-    description: "Structured training programs equip family members and professional caregivers with the skills needed to support rehabilitation confidently.",
+    description: "Structured training programs equip family members and professional caregivers with the skills needed to support there patient",
     image: "/SERVISES/image-3.png",
     accent: "#82281a",
   },
   {
     title: "Online Consultation",
     slug: "online-consultation",
-    description: "Instant access to licensed therapists and healthcare professionals through secure video calls, chat, and remote monitoring tools.",
+    description: "Access to licensed healthcare professionals through secure video calls, chat.",
     image: "/SERVISES/image-5.png",
     accent: "#82281a",
   },
   {
     title: "Assistive Devices",
     slug: "assistive-devices",
-    description: "Access high-quality, modern assistive devices like crutches, wheelchairs, and prosthetics to support independent living and rehabilitation.",
-    image: "/SERVISES/assistive-devices.png",
+    description: "Access Local-made assistive devices like crutches, wheelchairs, and prosthetics to support independent living and rehabilitation.",
+    image: "/assistive device.png",
     accent: "#FFAA00",
   },
 ];
@@ -186,9 +186,8 @@ export function Services() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div
-          className={`flex flex-col sm:flex-row items-start sm:items-end justify-between mb-12 gap-4 transition-all duration-700 ${
-            visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
-          }`}
+          className={`flex flex-col sm:flex-row items-start sm:items-end justify-between mb-12 gap-4 transition-all duration-700 ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
+            }`}
         >
           <div>
             <span
@@ -238,16 +237,15 @@ export function Services() {
               visible={visible}
               active={activeIndex === i}
               onHover={() => setActiveIndex(i)}
-              onLeave={() => {}}
+              onLeave={() => { }}
             />
           ))}
         </div>
 
         {/* Dot indicators */}
         <div
-          className={`flex justify-center items-center gap-2 mt-8 transition-all duration-700 delay-500 ${
-            visible ? "opacity-100" : "opacity-0"
-          }`}
+          className={`flex justify-center items-center gap-2 mt-8 transition-all duration-700 delay-500 ${visible ? "opacity-100" : "opacity-0"
+            }`}
         >
           {services.map((_, i) => (
             <button
