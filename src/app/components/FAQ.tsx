@@ -157,7 +157,7 @@ export function FAQ() {
                 </div>
                 <div>
                   <p className="text-sm text-white/70 mb-1 font-medium">Hotline:</p>
-                  <p className="font-semibold">+250 788 000 000</p>
+                  <p className="font-semibold">+250 782 209 014</p>
                 </div>
               </div>
 
@@ -168,7 +168,7 @@ export function FAQ() {
                 </div>
                 <div>
                   <p className="text-sm text-white/70 mb-1 font-medium">SMS / Whatsapp</p>
-                  <p className="font-semibold">+250 788 000 000</p>
+                  <p className="font-semibold">+250 782 209 014</p>
                 </div>
               </div>
 
@@ -179,7 +179,7 @@ export function FAQ() {
                 </div>
                 <div>
                   <p className="text-sm text-white/70 mb-1 font-medium">Email:</p>
-                  <p className="font-semibold break-all">info@livucare.rw</p>
+                  <p className="font-semibold break-all">uwaseflora866@gmail.com</p>
                 </div>
               </div>
             </div>
@@ -187,7 +187,7 @@ export function FAQ() {
             <div className="pt-8 mt-8 border-t border-white/10">
               <p className="text-sm font-bold mb-4">Connect with us</p>
               <div className="flex gap-4">
-                <a href="mailto:info@livucare.rw" className="w-10 h-10 rounded-full flex items-center justify-center bg-white/10 text-white hover:bg-[#c9a84c] transition-all"><img src="/icons8-gmail-48.png" alt="Gmail" className="w-6 h-6 object-contain" /></a>
+                <a href="mailto:uwaseflora866@gmail.com" className="w-10 h-10 rounded-full flex items-center justify-center bg-white/10 text-white hover:bg-[#c9a84c] transition-all"><img src="/icons8-gmail-48.png" alt="Gmail" className="w-6 h-6 object-contain" /></a>
                 <a href="#" className="w-10 h-10 rounded-full flex items-center justify-center bg-white/10 text-white hover:bg-[#c9a84c] transition-all"><img src="/icons8-instagram-24.png" alt="Instagram" className="w-6 h-6 object-contain" /></a>
                 <a href="#" className="w-10 h-10 rounded-full flex items-center justify-center bg-white/10 text-white hover:bg-[#c9a84c] transition-all"><img src="/icons8-linkedin-48.png" alt="LinkedIn" className="w-6 h-6 object-contain" /></a>
                 <a href="#" className="w-10 h-10 rounded-full flex items-center justify-center bg-white/10 text-white hover:bg-[#c9a84c] transition-all"><img src="/icons8-x-50.png" alt="X" className="w-6 h-6 object-contain" /></a>

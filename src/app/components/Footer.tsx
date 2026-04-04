@@ -10,7 +10,7 @@ const quickLinks = [
 ];
 
 const socials = [
-  { icon: "/icons8-gmail-48.png", label: "Gmail", href: "mailto:info@livucare.rw" },
+  { icon: "/icons8-gmail-48.png", label: "Gmail", href: "mailto:uwaseflora866@gmail.com" },
   { icon: "/icons8-x-50.png", label: "X (Twitter)", href: "#" },
   { icon: "/icons8-linkedin-48.png", label: "LinkedIn", href: "https://www.linkedin.com/company/risebeyong-organisation/posts/?feedView=all" },
   { icon: "/icons8-instagram-24.png", label: "Instagram", href: "#" },
@@ -125,25 +125,25 @@ export function Footer() {
               <li className="flex items-start gap-3">
                 <img src="/icons8-gmail-48.png" alt="Email" className="w-4 h-4 mt-0.5 shrink-0 object-contain" />
                 <a
-                  href="mailto:info@livucare.rw"
+                  href="mailto:uwaseflora866@gmail.com"
                   className="text-sm transition-colors"
                   style={{ color: "rgba(255,255,255,0.75)" }}
                   onMouseEnter={(e) => (e.currentTarget.style.color = "white")}
                   onMouseLeave={(e) => (e.currentTarget.style.color = "rgba(255,255,255,0.75)")}
                 >
-                  info@livucare.rw
+                  uwaseflora866@gmail.com
                 </a>
               </li>
               <li className="flex items-start gap-3">
                 <Phone size={16} className="mt-0.5 shrink-0" style={{ color: "#FFAA00" }} />
                 <a
-                  href="tel:+250788000000"
+                  href="tel:+250782209014"
                   className="text-sm transition-colors"
                   style={{ color: "rgba(255,255,255,0.75)" }}
                   onMouseEnter={(e) => (e.currentTarget.style.color = "white")}
                   onMouseLeave={(e) => (e.currentTarget.style.color = "rgba(255,255,255,0.75)")}
                 >
-                  +250 788 000 000
+                  +250 782 209 014
                 </a>
               </li>
             </ul>

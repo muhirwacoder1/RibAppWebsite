@@ -6,7 +6,6 @@ const navLinks = [
   { label: "Home", href: "/#home" },
   { label: "Services", href: "/services" },
   { label: "About", href: "/about" },
-  { label: "Blogs", href: "/blogs" },
   { label: "Team", href: "/team" },
 ];
 

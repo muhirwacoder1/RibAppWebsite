@@ -24,7 +24,7 @@ const teamData = [
   {
     name: "Peter Mooni Nyangenzi",
     role: "Occupational Therapist Specialist",
-    image: "https://images.unsplash.com/photo-1608651172105-659699bd9267?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600",
+    image: "/team/peter.jpeg",
     linkedin: "https://www.linkedin.com/company/risebeyong-organisation/posts/?feedView=all",
   },
   {

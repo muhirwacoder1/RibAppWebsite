@@ -75,9 +75,8 @@ export function Values() {
           {values.map((value, i) => (
             <div
               key={value.name}
-              className={`group rounded-2xl overflow-hidden transition-all duration-500 hover:shadow-2xl hover:-translate-y-2 ${
-                visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
-              }`}
+              className={`group rounded-2xl overflow-hidden transition-all duration-500 hover:shadow-2xl hover:-translate-y-2 ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+                }`}
               style={{
                 backgroundColor: "white",
                 transitionDelay: `${i * 120}ms`,
@@ -110,10 +109,9 @@ export function Values() {
         </div>
 
         {/* 'More Values' Button */}
-        <div 
-          className={`mt-14 text-center transition-all duration-700 delay-300 ${
-            visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
-          }`}
+        <div
+          className={`mt-14 text-center transition-all duration-700 delay-300 ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
+            }`}
         >
           <Link
             to="/values"

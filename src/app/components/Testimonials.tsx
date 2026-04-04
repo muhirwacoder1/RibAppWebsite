@@ -4,23 +4,9 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 const testimonials = [
   {
     quote:
-      "LIVU Care changed my son's life. We no longer have to travel hours for physiotherapy. The sessions are easy to follow and the therapists are so supportive. I feel equipped with real skills and knowledge I can use every day.",
+      "Before LIVU Care, I did not know how to help my child at home. Now I feel confident, and I see real improvement every day.",
     name: "Marie K.",
     role: "Parent, Kigali",
-    image: "/tetimonials.jpeg",
-  },
-  {
-    quote:
-      "As a caregiver, the training gave me the confidence to support my patient at home. I feel equipped with real skills and knowledge I can use every day. Consequat non fringilla risus convallis.",
-    name: "Jean-Pierre N.",
-    role: "Caregiver, Huye",
-    image: "/tetimonials.jpeg",
-  },
-  {
-    quote:
-      "The online consultation feature is a game changer for rural communities. Patients who would never access a clinic can now get world-class advice from certified professionals.",
-    name: "Dr. Aisha M.",
-    role: "Partner Clinician",
     image: "/tetimonials.jpeg",
   },
 ];
@@ -28,9 +14,6 @@ const testimonials = [
 export function Testimonials() {
   const ref = useRef<HTMLDivElement>(null);
   const [visible, setVisible] = useState(false);
-  const [current, setCurrent] = useState(0);
-  const [animating, setAnimating] = useState(false);
-
   useEffect(() => {
     const observer = new IntersectionObserver(
       ([entry]) => { if (entry.isIntersecting) setVisible(true); },
@@ -40,25 +23,7 @@ export function Testimonials() {
     return () => observer.disconnect();
   }, []);
 
-  useEffect(() => {
-    const interval = setInterval(() => navigate("next"), 6000);
-    return () => clearInterval(interval);
-  }, [current]);
-
-  const navigate = (dir: "prev" | "next") => {
-    if (animating) return;
-    setAnimating(true);
-    setTimeout(() => {
-      setCurrent((c) =>
-        dir === "next"
-          ? (c + 1) % testimonials.length
-          : (c - 1 + testimonials.length) % testimonials.length
-      );
-      setAnimating(false);
-    }, 300);
-  };
-
-  const t = testimonials[current];
+  const t = testimonials[0];
 
   return (
     <section
@@ -107,12 +72,10 @@ export function Testimonials() {
             <div
               className="relative overflow-hidden shadow-2xl"
               style={{
-                width: "100%",
                 maxWidth: "360px",
                 height: "420px",
                 borderRadius: "16px",
-                transition: "opacity 0.3s ease",
-                opacity: animating ? 0 : 1,
+                opacity: 1,
               }}
             >
               <img
@@ -161,8 +124,7 @@ export function Testimonials() {
             <div
               style={{
                 minHeight: "130px",
-                transition: "opacity 0.3s ease",
-                opacity: animating ? 0 : 1,
+                opacity: 1,
               }}
             >
               <p
@@ -192,25 +154,7 @@ export function Testimonials() {
               </div>
             </div>
 
-            {/* Navigation buttons */}
-            <div className="flex items-center gap-4 mt-8">
-              <button
-                onClick={() => navigate("prev")}
-                className="w-11 h-11 rounded-full flex items-center justify-center transition-all duration-200 hover:scale-105"
-                style={{ border: "2px solid #82281a", color: "#82281a", backgroundColor: "white" }}
-                aria-label="Previous testimonial"
-              >
-                <ChevronLeft size={18} />
-              </button>
-              <button
-                onClick={() => navigate("next")}
-                className="w-11 h-11 rounded-full flex items-center justify-center transition-all duration-200 hover:scale-105"
-                style={{ backgroundColor: "#82281a", color: "white" }}
-                aria-label="Next testimonial"
-              >
-                <ChevronRight size={18} />
-              </button>
-            </div>
+            {/* Navigation removed as there is only one testimonial */}
           </div>
         </div>
       </div>

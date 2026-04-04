@@ -10,47 +10,56 @@ const serviceList = [
   {
     title: "Home-Based Rehabilitation Support",
     description: "We provide guided home-based rehabilitation programs that help persons with disabilities continue rehabilitation safely and consistently beyond the hospital. Our approach focuses on function, mobility, posture, independence, and participation in daily life, making rehabilitation more practical within the home and community environment.",
-    icon: <Home size={32} />
+    icon: <Home size={32} />,
+    image: "/SERVISES/home based rehab.jpg"
   },
   {
     title: "Caregiver Training and Education",
     description: "We equip caregivers with the knowledge and skills they need to support rehabilitation confidently at home. This includes practical guidance on positioning, feeding, handling, safety, daily routines, and rehabilitation activities, helping caregivers provide better support while reducing stress and uncertainty.",
-    icon: <GraduationCap size={32} />
+    icon: <GraduationCap size={32} />,
+    image: "/SERVISES/education.jpg"
   },
   {
     title: "Professional Caregiving Services",
     description: "LIVU Care trains caregivers and connects families to trained caregiving support when additional help is needed. This service is designed for families who require more structured, hands-on assistance to ensure consistent rehabilitation and quality daily care.",
-    icon: <Users size={32} />
+    icon: <Users size={32} />,
+    image: "/SERVISES/Caregiving Services.jpg"
   },
   {
     title: "AI-Personalized Rehabilitation Guidance",
     description: "Our platform uses artificial intelligence to personalize rehabilitation guidance based on each user’s condition, progress, and functional needs. This helps make care more responsive and adaptive, while keeping physiotherapists and rehabilitation professionals in clinical control of the rehabilitation journey.",
-    icon: <Brain size={32} />
+    icon: <Brain size={32} />,
+    image: "/SERVISES/ai personal.jpg"
   },
   {
     title: "AI Chat Support and Digital Guidance",
     description: "LIVU Care includes interactive digital support that helps caregivers and families access guidance, answers, and rehabilitation information more easily. This helps users navigate care with greater confidence and timely support.",
-    icon: <MessageCircle size={32} />
+    icon: <MessageCircle size={32} />,
+    image: "/SERVISES/ai assistence.jpg"
   },
   {
     title: "Teleconsultation and Follow-Up",
     description: "Families can connect with rehabilitation professionals remotely for follow-up, guidance, and early intervention when concerns arise. This strengthens continuity of care and reduces the need to depend only on in-person hospital visits.",
-    icon: <Video size={32} />
+    icon: <Video size={32} />,
+    image: "/SERVISES/teleconsul.jpg"
   },
   {
     title: "Assistive Device Support",
     description: "We provide guidance on affordable, locally appropriate assistive devices that can improve mobility, independence, positioning, and participation. LIVU Care also supports families in understanding what devices may be needed and how they can be used effectively.",
-    icon: <Accessibility size={32} />
+    icon: <Accessibility size={32} />,
+    image: "/SERVISES/assistive.jpg"
   },
   {
     title: "Empowerment and Capacity Building Programs",
     description: "Beyond rehabilitation, we are committed to empowering persons with disabilities and caregivers through learning, confidence-building, and practical support that strengthens independence, dignity, and resilience.",
-    icon: <BarChart size={32} />
+    icon: <BarChart size={32} />,
+    image: "/SERVISES/empower.jpg"
   },
   {
     title: "Peer Support and Community Engagement",
     description: "LIVU Care creates spaces where caregivers and families can connect, learn from one another, and work together toward shared improvement. Through both platform-based interaction and in-person engagement, we promote peer support, reduce isolation, and strengthen community-centered rehabilitation.",
-    icon: <UserPlus size={28} className="text-[#82281a]" />
+    icon: <UserPlus size={28} className="text-[#82281a]" />,
+    image: "/SERVISES/peer.jpg"
   }
 ];
 
@@ -112,39 +121,40 @@ export default function OurServices() {
           </div>
 
           {/* ═══════════════ SERVICES LIST (HORIZONTAL) ═══════════════ */}
-          <div className="flex flex-col gap-6 md:gap-8">
+          <div className="flex flex-col gap-10 md:gap-16">
             {serviceList.map((service, i) => (
               <div 
                 key={i}
-                className="group relative p-6 md:p-8 rounded-[40px] shadow-lg transition-all duration-500 hover:-translate-y-1 hover:shadow-2xl border border-white/5 flex flex-col sm:flex-row items-center sm:items-start gap-6 md:gap-10 overflow-hidden"
-                style={{ backgroundColor: "#82281a", transitionDelay: `${i * 50}ms` }}
+                className={`group relative p-8 md:p-12 rounded-[50px] shadow-xl transition-all duration-500 hover:-translate-y-2 hover:shadow-2xl border border-white/5 flex flex-col ${i % 2 === 1 ? "sm:flex-row-reverse" : "sm:flex-row"} items-center gap-8 md:gap-16 overflow-hidden`}
+                style={{ backgroundColor: "#82281a", transitionDelay: `${i * 100}ms` }}
               >
                 {/* Background decorative blob */}
-                <div className="absolute -bottom-10 -right-10 w-40 h-40 bg-white/5 rounded-full blur-3xl group-hover:scale-150 transition-transform duration-700" />
-
-                <div 
-                  className="w-16 h-16 md:w-20 md:h-20 rounded-3xl flex items-center justify-center shrink-0 transition-transform duration-500 group-hover:scale-110 shadow-md border"
-                  style={{ backgroundColor: "rgba(255,170,0,0.15)", borderColor: "rgba(255,170,0,0.3)" }}
-                >
-                  <div style={{ color: "#FFAA00" }}>
-                    {service.icon}
-                  </div>
-                </div>
+                <div className="absolute -bottom-20 -right-20 w-80 h-80 bg-white/5 rounded-full blur-[100px] group-hover:scale-150 transition-transform duration-1000" />
                 
+                {/* Service Image (Increased Size) */}
+                <div className="w-full sm:w-[45%] aspect-[4/3] sm:aspect-square md:aspect-video shrink-0 relative rounded-[35px] overflow-hidden shadow-2xl border border-white/10 transition-all duration-700 group-hover:scale-[1.03]">
+                  <img 
+                    src={service.image} 
+                    alt={service.title} 
+                    className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent opacity-60" />
+                </div>
+
                 <div className="flex-1 text-center sm:text-left relative z-10">
-                  <h3 className="text-xl md:text-2xl font-extrabold mb-3 leading-tight" style={{ color: "#FFAA00" }}>
+                  <h3 className="text-2xl md:text-4xl font-extrabold mb-6 leading-tight tracking-tight" style={{ color: "#FFAA00" }}>
                     {service.title}
                   </h3>
-                  <p className="font-medium leading-[1.7] text-sm md:text-base max-w-4xl" style={{ color: "rgba(255,255,255,0.85)" }}>
+                  <p className="font-medium leading-[1.8] text-base md:text-lg opacity-90 max-w-2xl" style={{ color: "white" }}>
                     {service.description}
                   </p>
+                  
+                  {/* Decorative line */}
+                  <div 
+                    className={`mt-8 w-20 h-1.5 rounded-full transition-all duration-500 group-hover:w-32 mx-auto sm:mx-0`}
+                    style={{ backgroundColor: "#FFAA00" }}
+                  />
                 </div>
-
-                {/* Accent line on the left */}
-                <div 
-                  className="absolute left-0 top-1/2 -translate-y-1/2 w-1.5 h-1/2 rounded-r-full transition-all duration-300 opacity-0 group-hover:opacity-100"
-                  style={{ backgroundColor: "#FFAA00" }}
-                />
               </div>
             ))}
           </div>

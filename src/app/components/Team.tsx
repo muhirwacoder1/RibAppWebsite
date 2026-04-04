@@ -27,7 +27,7 @@ const team = [
   {
     name: "Peter Mooni Nyangenzi",
     role: "Occupational Therapist Specialist",
-    image: "https://images.unsplash.com/photo-1608651172105-659699bd9267?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600",
+    image: "/team/peter.jpeg",
     bg: "#f5e9ce",
     linkedin: "https://www.linkedin.com/company/risebeyong-organisation/posts/?feedView=all",
   },
@@ -80,7 +80,7 @@ export function Team() {
       id="team"
       ref={ref}
       className="py-20 md:py-28"
-      style={{ backgroundColor: "#b77c00", fontFamily: "'Century Gothic', 'AppleGothic', 'Nunito', sans-serif" }}
+      style={{ backgroundColor: "white", fontFamily: "'Century Gothic', 'AppleGothic', 'Nunito', sans-serif" }}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
@@ -94,10 +94,10 @@ export function Team() {
             >
               The People Behind LIVU Care
             </span>
-            <h2 style={{ fontSize: "clamp(1.8rem, 3.5vw, 2.6rem)", fontWeight: 800, color: "white" }}>
+            <h2 style={{ fontSize: "clamp(1.8rem, 3.5vw, 2.6rem)", fontWeight: 800, color: "#82281a" }}>
               Meet Our Team
             </h2>
-            <p className="mt-3" style={{ color: "rgba(255,255,255,0.9)", maxWidth: "520px", lineHeight: "1.7" }}>
+            <p className="mt-3" style={{ color: "#1a1a1a", maxWidth: "520px", lineHeight: "1.7" }}>
               A passionate team of healthcare professionals, technologists, and community advocates united by a shared mission.
             </p>
           </div>
@@ -106,15 +106,15 @@ export function Team() {
           <div className="flex items-center gap-4 shrink-0">
             <button
               onClick={() => scroll("left")}
-              className="w-12 h-12 rounded-full flex items-center justify-center transition-all duration-300 hover:scale-105"
-              style={{ border: "2px solid #82281a", backgroundColor: "white", color: "#82281a" }}
+              className="w-12 h-12 rounded-full flex items-center justify-center transition-all duration-300 hover:scale-105 border-2 shadow-sm"
+              style={{ borderColor: "#82281a", backgroundColor: "white", color: "#82281a" }}
               aria-label="Scroll left"
             >
               <ChevronLeft size={24} />
             </button>
             <button
               onClick={() => scroll("right")}
-              className="w-12 h-12 rounded-full flex items-center justify-center transition-all duration-300 hover:scale-105"
+              className="w-12 h-12 rounded-full flex items-center justify-center transition-all duration-300 hover:scale-105 shadow-md"
               style={{ backgroundColor: "#82281a", color: "white" }}
               aria-label="Scroll right"
             >

@@ -46,14 +46,14 @@ export function WhoWeAre() {
               {/* Mission Card */}
               <div
                 className="flex items-start gap-4 p-5 rounded-2xl shadow-sm transition-all hover:-translate-y-1 hover:shadow-md"
-                style={{ backgroundColor: "#b77c00" }}
+                style={{ backgroundColor: "#82281a" }}
               >
-                <div className="w-12 h-12 rounded-full flex items-center justify-center shrink-0" style={{ backgroundColor: "rgba(255,255,255,0.15)" }}>
+                <div className="w-12 h-12 rounded-full flex items-center justify-center shrink-0" style={{ backgroundColor: "rgba(255,255,255,0.1)" }}>
                   <img src="/target.png" alt="Mission" className="w-6 h-6 object-contain" style={{ filter: "brightness(0) invert(1)" }} />
                 </div>
                 <div>
-                  <h3 className="text-lg font-bold mb-1.5" style={{ color: "white" }}>Our Mission</h3>
-                  <p className="text-sm md:text-[0.95rem] leading-[1.6]" style={{ color: "rgba(255,255,255,0.95)" }}>
+                  <h3 className="text-lg font-bold mb-1.5" style={{ color: "#FFAA00" }}>Our Mission</h3>
+                  <p className="text-sm md:text-[0.95rem] leading-[1.6]" style={{ color: "rgba(255,255,255,0.9)" }}>
                     To empower persons with disabilities and their caregivers through accessible, home-based rehabilitation and inclusive support systems that strengthen health, participation, and dignity in everyday life.
                   </p>
                 </div>
@@ -61,14 +61,14 @@ export function WhoWeAre() {
               {/* Vision Card */}
               <div
                 className="flex items-start gap-4 p-5 rounded-2xl shadow-sm transition-all hover:-translate-y-1 hover:shadow-md"
-                style={{ backgroundColor: "#b77c00" }}
+                style={{ backgroundColor: "#82281a" }}
               >
-                <div className="w-12 h-12 rounded-full flex items-center justify-center shrink-0" style={{ backgroundColor: "rgba(255,255,255,0.15)" }}>
+                <div className="w-12 h-12 rounded-full flex items-center justify-center shrink-0" style={{ backgroundColor: "rgba(255,255,255,0.1)" }}>
                   <img src="/vision.png" alt="Vision" className="w-6 h-6 object-contain" style={{ filter: "brightness(0) invert(1)" }} />
                 </div>
                 <div>
-                  <h3 className="text-lg font-bold mb-1.5" style={{ color: "white" }}>Our Vision</h3>
-                  <p className="text-sm md:text-[0.95rem] leading-[1.6]" style={{ color: "rgba(255,255,255,0.95)" }}>
+                  <h3 className="text-lg font-bold mb-1.5" style={{ color: "#FFAA00" }}>Our Vision</h3>
+                  <p className="text-sm md:text-[0.95rem] leading-[1.6]" style={{ color: "rgba(255,255,255,0.9)" }}>
                     A future where every person in need of rehabilitation can access continuous, affordable, and community-based support and live, learn, work, and belong with dignity.
                   </p>
                 </div>
@@ -77,8 +77,8 @@ export function WhoWeAre() {
 
             <Link
               to="/team"
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-full font-semibold text-sm text-white transition-all duration-200 hover:opacity-90 hover:shadow-lg group"
-              style={{ backgroundColor: "#82281a" }}
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-full font-bold text-sm transition-all duration-200 hover:opacity-90 hover:shadow-lg group shadow-md"
+              style={{ backgroundColor: "#FFAA00", color: "#82281a" }}
             >
               Meet Our Team
               <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
