@@ -177,7 +177,7 @@ export default function OurServices() {
             </div>
             
             <a 
-              href="mailto:contact@livu.care"
+              href="mailto:support@livucare.rw"
               className="relative z-10 flex items-center gap-3 px-10 py-5 rounded-full font-extrabold text-lg transition-all duration-300 hover:scale-105 active:scale-95 shadow-xl w-fit"
               style={{ backgroundColor: "#FFAA00", color: "#82281a" }}
             >

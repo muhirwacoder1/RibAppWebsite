@@ -362,7 +362,7 @@ export default function ServiceDetail() {
               Call Us Now
             </a>
             <a
-              href="mailto:info@livucare.rw"
+              href="mailto:support@livucare.rw"
               className="inline-flex items-center gap-2 px-8 py-4 rounded-full font-bold text-sm transition-all hover:scale-105"
               style={{ border: "2px solid rgba(255,255,255,0.3)", color: "white" }}
             >

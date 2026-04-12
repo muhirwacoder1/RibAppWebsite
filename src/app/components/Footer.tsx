@@ -10,7 +10,7 @@ const quickLinks = [
 ];
 
 const socials = [
-  { icon: "/icons8-gmail-48.png", label: "Gmail", href: "mailto:uwaseflora866@gmail.com" },
+  { icon: "/icons8-gmail-48.png", label: "Email", href: "mailto:support@livucare.rw" },
   { icon: "/icons8-x-50.png", label: "X (Twitter)", href: "#" },
   { icon: "/icons8-linkedin-48.png", label: "LinkedIn", href: "https://www.linkedin.com/company/risebeyong-organisation/posts/?feedView=all" },
   { icon: "/icons8-instagram-24.png", label: "Instagram", href: "#" },
@@ -125,13 +125,13 @@ export function Footer() {
               <li className="flex items-start gap-3">
                 <img src="/icons8-gmail-48.png" alt="Email" className="w-4 h-4 mt-0.5 shrink-0 object-contain" />
                 <a
-                  href="mailto:uwaseflora866@gmail.com"
+                  href="mailto:support@livucare.rw"
                   className="text-sm transition-colors"
                   style={{ color: "rgba(255,255,255,0.75)" }}
                   onMouseEnter={(e) => (e.currentTarget.style.color = "white")}
                   onMouseLeave={(e) => (e.currentTarget.style.color = "rgba(255,255,255,0.75)")}
                 >
-                  uwaseflora866@gmail.com
+                  support@livucare.rw
                 </a>
               </li>
               <li className="flex items-start gap-3">
