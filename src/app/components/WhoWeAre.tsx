@@ -95,14 +95,7 @@ export function WhoWeAre() {
                 alt="LIVU Care team and community"
                 className="w-full h-auto object-cover rounded-2xl"
               />
-              {/* Floating stat */}
-              <div
-                className="absolute -top-5 -right-5 w-28 h-28 rounded-2xl flex flex-col items-center justify-center shadow-lg"
-                style={{ backgroundColor: "#c9a84c" }}
-              >
-                <span className="text-white font-bold" style={{ fontSize: "1.6rem" }}>95%</span>
-                <span className="text-white/90 text-xs text-center px-2 mt-1">Patient Satisfaction</span>
-              </div>
+
             </div>
 
             {/* Vision card moved to left column */}

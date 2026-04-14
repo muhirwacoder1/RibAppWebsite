@@ -61,7 +61,7 @@ export function Navbar() {
           >
             <img 
               src="/logorbapp.jpeg" 
-              alt="LIVU Care Logo" 
+              alt="LIVU Care" 
               className="h-10 w-auto md:h-12 object-contain transition-transform duration-300 group-hover:scale-105"
             />
           </a>

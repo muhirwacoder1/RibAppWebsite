@@ -52,7 +52,7 @@ export function Footer() {
               <div
                 className="w-10 h-10 rounded-full flex items-center justify-center overflow-hidden"
               >
-                <img src="/logorbapp.jpeg" alt="LIVU Care Logo" className="w-full h-full object-cover" />
+                <img src="/logorbapp.jpeg" alt="LIVU Care" className="w-full h-full object-cover" />
               </div>
               <span className="text-xl font-bold text-white">
                 LIVU <span style={{ color: "#FFAA00" }}>Care</span>
