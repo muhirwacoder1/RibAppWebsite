@@ -4,7 +4,7 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 const testimonials = [
   {
     quote:
-      "Before LIVU Care, I did not know how to help my child at home. Now I feel confident, and I see real improvement every day.",
+      "With LIVU Care, I will know exactly how to support your child at home and i will see real improvement every day.",
     name: "Marie K.",
     role: "Parent, Kigali",
     image: "/tetimonials.jpeg",

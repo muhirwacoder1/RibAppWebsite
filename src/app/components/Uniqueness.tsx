@@ -3,10 +3,10 @@ import { Link } from "react-router";
 import { CheckCircle2 } from "lucide-react";
 
 const points = [
-  "Digital guidance tailored for home recovery",
-  "Professional caregiver training programs",
-  "Real-time access to certified physiotherapists",
-  "Affordable plans designed for African households",
+  "Home recovery plans designed by therapists",
+  "Practical training for caregivers",
+  "Direct access to certified physiotherapists",
+  "Pricing built for African households",
 ];
 
 export function Uniqueness() {
@@ -111,7 +111,7 @@ export function Uniqueness() {
               <span style={{ color: "#FFAA00" }}>Home Rehabilitation</span>
             </h2>
             <p className="mb-8" style={{ color: "rgba(255,255,255,0.8)", lineHeight: "1.8", fontSize: "1rem" }}>
-              Too many families in Rwanda are forced to rely on long hospital stays, expensive travel, and limited specialist access to receive rehabilitation. LIVU Care changes that by bringing rehabilitation support into homes and communities through digital guidance, caregiver education, community support, and professional follow-up.
+              In Rwanda, rehabilitation often means long hospital stays, costly travel, and long waits to see a specialist. LIVU Care brings care home with digital guidance, caregiver training, and ongoing support from certified physiotherapists.
             </p>
 
             <ul className="space-y-3 mb-8">

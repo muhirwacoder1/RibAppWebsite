@@ -23,7 +23,7 @@ export function Hero() {
       <div className="absolute inset-0 z-0">
         <div
           className="absolute inset-0 z-10"
-          style={{ background: "rgba(0, 0, 0, 0.6)" }}
+          style={{ background: "rgba(0, 0, 0, 0.25)" }}
         />
         <video
           autoPlay
@@ -48,8 +48,8 @@ export function Hero() {
             }`}
           style={{ fontSize: "clamp(1.75rem, 4.5vw, 3rem)", lineHeight: "1.15", fontWeight: 800 }}
         >
-          Transforming home-based rehabilitation for persons with disabilities, through{" "}
-          <span style={{ color: "#FFAA00" }}>digital innovation</span> in Africa
+          Bringing rehabilitation home across{" "}
+          <span style={{ color: "#FFAA00" }}>Rwanda</span>.
         </h1>
 
         <p
@@ -57,7 +57,7 @@ export function Hero() {
             }`}
           style={{ fontSize: "clamp(0.85rem, 1.5vw, 1.05rem)", lineHeight: "1.75", maxWidth: "680px" }}
         >
-          LIVU Care is a digital rehabilitation organization empowering persons with disabilities, caregivers, and communities through accessible, affordable, and home-based rehabilitation solutions that promote dignity, independence, and full participation in everyday life.
+          LIVU Care helps persons with disabilities and their caregivers continue rehabilitation beyond the hospital through digital guidance, caregiver training, and direct support from certified therapists.
         </p>
 
         <div

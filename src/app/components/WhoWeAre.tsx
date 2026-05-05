@@ -39,7 +39,7 @@ export function WhoWeAre() {
               Across Africa
             </h2>
             <p className="mb-8" style={{ color: "#111", lineHeight: "1.8", fontSize: "1rem" }}>
-              LIVU Care is a Rwanda-based digital rehabilitation organization advancing inclusive, home-based rehabilitation for persons with disabilities through mobile technology, caregiver empowerment, and community-centered support. We develop accessible rehabilitation solutions that help individuals continue care beyond the hospital, improve function and independence, and participate more fully in school, work, family, and community life. By combining rehabilitation expertise, digital innovation, and local community engagement, LIVU Care is redefining how rehabilitation is delivered in Africa: making it more accessible, affordable, and impactful for those who need it most.
+              LIVU Care is a Rwanda-based organization rethinking how rehabilitation is delivered in Africa. We combine mobile technology, caregiver training, and community partnerships to help people continue care after discharge and return to school, work, and family life with confidence.
             </p>
 
             <div className="flex flex-col gap-4 mb-8">
@@ -54,7 +54,7 @@ export function WhoWeAre() {
                 <div>
                   <h3 className="text-lg font-bold mb-1.5" style={{ color: "#FFAA00" }}>Our Mission</h3>
                   <p className="text-sm md:text-[0.95rem] leading-[1.6]" style={{ color: "rgba(255,255,255,0.9)" }}>
-                    To empower persons with disabilities and their caregivers through accessible, home-based rehabilitation and inclusive support systems that strengthen health, participation, and dignity in everyday life.
+                    To make home-based rehabilitation accessible to persons with disabilities and the caregivers who support them.
                   </p>
                 </div>
               </div>
@@ -69,7 +69,7 @@ export function WhoWeAre() {
                 <div>
                   <h3 className="text-lg font-bold mb-1.5" style={{ color: "#FFAA00" }}>Our Vision</h3>
                   <p className="text-sm md:text-[0.95rem] leading-[1.6]" style={{ color: "rgba(255,255,255,0.9)" }}>
-                    A future where every person in need of rehabilitation can access continuous, affordable, and community-based support and live, learn, work, and belong with dignity.
+                    A future where rehabilitation doesn't end at the hospital door and everyone who needs it can continue, at home, in their community.
                   </p>
                 </div>
               </div>
@@ -89,7 +89,7 @@ export function WhoWeAre() {
           <div
             className={`relative transition-all duration-700 delay-200 ${visible ? "opacity-100 translate-x-0" : "opacity-0 translate-x-8"}`}
           >
-            <div className="relative rounded-2xl overflow-hidden shadow-2xl mb-8">
+            <div className="relative rounded-2xl overflow-hidden shadow-2xl mb-8 mx-auto" style={{ maxWidth: "75%" }}>
               <img
                 src="/alex (1).png"
                 alt="LIVU Care team and community"
