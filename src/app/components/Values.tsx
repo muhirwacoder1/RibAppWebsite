@@ -48,7 +48,7 @@ export function Values() {
   return (
     <section
       ref={ref}
-      className="py-20 md:py-28"
+      className="pt-20 pb-10 md:pt-28 md:pb-12"
       style={{ backgroundColor: "#f5f5f5", fontFamily: "'Century Gothic', 'AppleGothic', 'Nunito', sans-serif" }}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

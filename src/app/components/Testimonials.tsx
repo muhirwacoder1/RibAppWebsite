@@ -1,5 +1,4 @@
 import { useRef, useEffect, useState } from "react";
-import { ChevronLeft, ChevronRight } from "lucide-react";
 
 const testimonials = [
   {
@@ -14,6 +13,7 @@ const testimonials = [
 export function Testimonials() {
   const ref = useRef<HTMLDivElement>(null);
   const [visible, setVisible] = useState(false);
+
   useEffect(() => {
     const observer = new IntersectionObserver(
       ([entry]) => { if (entry.isIntersecting) setVisible(true); },
@@ -29,132 +29,78 @@ export function Testimonials() {
     <section
       id="testimonials"
       ref={ref}
-      className="py-20 md:py-28"
+      className="pt-8 pb-12 md:pt-10 md:pb-16"
       style={{
-        backgroundColor: "white",
+        backgroundColor: "#FAF7F2",
         fontFamily: "'Century Gothic', 'AppleGothic', 'Nunito', sans-serif",
       }}
     >
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-3xl mx-auto px-4 sm:px-6 text-center">
+        {/* TESTIMONIALS label — typography untouched */}
+        <p
+          style={{
+            letterSpacing: "0.2em",
+            fontSize: "1.3rem",
+            fontWeight: 600,
+            color: "#FFAA00",
+            textTransform: "uppercase",
+            marginBottom: "1rem",
+          }}
+        >
+          TESTIMONIALS
+        </p>
+
+        {/* Large decorative quote mark */}
         <div
-          className={`grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center transition-all duration-700 ${
-            visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+          style={{
+            color: "#FFAA00",
+            fontSize: "4.5rem",
+            lineHeight: 1,
+            marginBottom: "1.25rem",
+            fontFamily: "Georgia, serif",
+          }}
+        >
+          ❝
+        </div>
+
+        {/* Quote text */}
+        <div
+          className={`transition-all duration-700 ${
+            visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
           }`}
         >
-          {/* ── Left: Photo with decorative frame ── */}
-          <div className="relative flex items-center justify-center">
-            {/* Dot-grid background */}
-            <div
-              className="absolute inset-0 -z-10"
+          <p
+            style={{
+              color: "#1a1a1a",
+              fontWeight: 700,
+              lineHeight: "1.6",
+              fontSize: "clamp(1.15rem, 2.5vw, 1.5rem)",
+              marginBottom: "2rem",
+            }}
+          >
+            {t.quote}
+          </p>
+
+          {/* Avatar + Name + Role */}
+          <div className="flex items-center justify-center gap-3">
+            <img
+              src={t.image}
+              alt={t.name}
               style={{
-                backgroundImage:
-                  "radial-gradient(circle, #c9a84c 1.2px, transparent 1.2px)",
-                backgroundSize: "18px 18px",
-                opacity: 0.18,
+                width: "44px",
+                height: "44px",
+                borderRadius: "50%",
+                objectFit: "cover",
+                objectPosition: "top",
+                flexShrink: 0,
               }}
             />
-
-            {/* Green accent bar — top */}
-            <div
-              className="absolute rounded-lg"
-              style={{
-                width: "56%",
-                height: "14px",
-                top: "-8px",
-                left: "50%",
-                transform: "translateX(-50%)",
-                backgroundColor: "#82281a",
-                borderRadius: "6px 6px 0 0",
-              }}
-            />
-
-            {/* Photo */}
-            <div
-              className="relative overflow-hidden shadow-2xl"
-              style={{
-                maxWidth: "360px",
-                height: "420px",
-                borderRadius: "16px",
-                opacity: 1,
-              }}
-            >
-              <img
-                src={t.image}
-                alt={t.name}
-                className="w-full h-full object-cover object-top"
-              />
-            </div>
-
-            {/* Green accent bar — bottom */}
-            <div
-              className="absolute rounded-lg"
-              style={{
-                width: "56%",
-                height: "14px",
-                bottom: "-8px",
-                left: "50%",
-                transform: "translateX(-50%)",
-                backgroundColor: "#82281a",
-                borderRadius: "0 0 6px 6px",
-              }}
-            />
-          </div>
-
-          {/* ── Right: Content ── */}
-          <div>
-            {/* Heading */}
-            <h2
-              className="mb-2"
-              style={{ fontSize: "clamp(2.2rem, 4.5vw, 3.2rem)", fontWeight: 800, color: "#FFAA00" }}
-            >
-              Testimonials
-            </h2>
-            <p className="mb-8" style={{ color: "#111", lineHeight: "1.6", fontSize: "0.95rem" }}>
-              Real stories from families, caregivers, and clinicians across Rwanda.
-            </p>
-
-            {/* Opening quote mark */}
-            <div style={{ color: "#82281a", lineHeight: 1 }}>
-              <svg width="40" height="32" viewBox="0 0 40 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M0 32V19.2C0 13.0667 1.6 8.26667 4.8 4.8C8 1.33333 12.5333 0 18.4 0V6.4C15.4667 6.4 13.2 7.2 11.6 8.8C10 10.4 9.2 12.8 9.2 16H16V32H0ZM24 32V19.2C24 13.0667 25.6 8.26667 28.8 4.8C32 1.33333 36.5333 0 42.4 0V6.4C39.4667 6.4 37.2 7.2 35.6 8.8C34 10.4 33.2 12.8 33.2 16H40V32H24Z" fill="#82281a" fillOpacity="0.15"/>
-              </svg>
-            </div>
-
-            {/* Quote text */}
-            <div
-              style={{
-                minHeight: "130px",
-                opacity: 1,
-              }}
-            >
-              <p
-                className="mb-6"
-                style={{ color: "#111", lineHeight: "1.85", fontSize: "clamp(0.92rem, 1.5vw, 1.05rem)" }}
-              >
-                {t.quote}
+            <div className="text-left">
+              <p style={{ fontWeight: 700, color: "#1a1a1a", fontSize: "0.95rem", marginBottom: "1px" }}>
+                {t.name}
               </p>
-
-              {/* Name & role */}
-              <div className="flex items-end justify-between">
-                <div>
-                  <p className="font-bold" style={{ color: "#1a1a1a", fontSize: "1rem" }}>
-                    {t.name}
-                  </p>
-                  <p className="text-sm" style={{ color: "#888" }}>
-                    {t.role}
-                  </p>
-                </div>
-
-                {/* Closing quote mark */}
-                <div style={{ color: "#82281a", lineHeight: 1 }}>
-                  <svg width="40" height="32" viewBox="0 0 40 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M40 0V12.8C40 18.9333 38.4 23.7333 35.2 27.2C32 30.6667 27.4667 32 21.6 32V25.6C24.5333 25.6 26.8 24.8 28.4 23.2C30 21.6 30.8 19.2 30.8 16H24V0H40ZM16 0V12.8C16 18.9333 14.4 23.7333 11.2 27.2C8 30.6667 3.46667 32 -2.4 32V25.6C0.533333 25.6 2.8 24.8 4.4 23.2C6 21.6 6.8 19.2 6.8 16H0V0H16Z" fill="#82281a" fillOpacity="0.15"/>
-                  </svg>
-                </div>
-              </div>
+              <p style={{ color: "#888", fontSize: "0.8rem" }}>{t.role}</p>
             </div>
-
-            {/* Navigation removed as there is only one testimonial */}
           </div>
         </div>
       </div>

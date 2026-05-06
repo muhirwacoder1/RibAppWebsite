@@ -79,7 +79,7 @@ export function Team() {
     <section
       id="team"
       ref={ref}
-      className="py-20 md:py-28"
+      className="pt-10 pb-10 md:pt-12 md:pb-12"
       style={{ backgroundColor: "white", fontFamily: "'Century Gothic', 'AppleGothic', 'Nunito', sans-serif" }}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
