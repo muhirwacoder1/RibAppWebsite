@@ -39,12 +39,6 @@ const teamData = [
     image: "/team/CECILIA.jpg",
     linkedin: "#",
   },
-  {
-    name: "Farayi Kaseke",
-    role: "Project Advisor",
-    image: "https://images.unsplash.com/photo-1671450960874-0903baf942c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600",
-    linkedin: "#",
-  },
 ];
 
 export default function OurTeam() {
