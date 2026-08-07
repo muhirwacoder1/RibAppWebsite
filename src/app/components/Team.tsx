@@ -45,13 +45,6 @@ const team = [
     bg: "#e8e0f5",
     linkedin: "#",
   },
-  {
-    name: "Farayi Kaseke",
-    role: "Project Advisor",
-    image: "https://images.unsplash.com/photo-1671450960874-0903baf942c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600",
-    bg: "#f0e8d8",
-    linkedin: "#",
-  },
 ];
 
 export function Team() {
